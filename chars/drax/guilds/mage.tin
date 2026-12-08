@@ -1,0 +1,7 @@
+#class {drax_mage} {kill}
+#class {drax_mage} {open}
+
+#NOP --- Mage specific settings;
+
+
+#class {drax_mage} {close}

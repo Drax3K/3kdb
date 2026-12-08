@@ -1,0 +1,7 @@
+#class {drax_fremen} {kill}
+#class {drax_fremen} {open}
+
+#NOP --- Fremen specific settings;
+
+
+#class {drax_fremen} {close}

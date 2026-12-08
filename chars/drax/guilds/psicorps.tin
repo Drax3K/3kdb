@@ -1,0 +1,7 @@
+#class {drax_psicorps} {kill}
+#class {drax_psicorps} {open}
+
+#NOP --- Psicorps specific settings;
+
+
+#class {drax_psicorps} {close}

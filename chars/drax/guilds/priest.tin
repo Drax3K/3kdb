@@ -1,0 +1,7 @@
+#class {drax_priest} {kill}
+#class {drax_priest} {open}
+
+#NOP --- Priest specific settings;
+
+
+#class {drax_priest} {close}

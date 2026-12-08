@@ -1,0 +1,7 @@
+#class {drax_cyborg} {kill}
+#class {drax_cyborg} {open}
+
+#NOP --- Cyborg specific settings;
+
+
+#class {drax_cyborg} {close}

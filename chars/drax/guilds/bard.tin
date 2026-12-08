@@ -1,0 +1,7 @@
+#class {drax_bard} {kill}
+#class {drax_bard} {open}
+
+#NOP --- Bard specific settings;
+
+
+#class {drax_bard} {close}

@@ -1,0 +1,7 @@
+#class {drax_monk} {kill}
+#class {drax_monk} {open}
+
+#NOP --- Monk specific settings;
+
+
+#class {drax_monk} {close}

@@ -1,0 +1,7 @@
+#class {drax_knight} {kill}
+#class {drax_knight} {open}
+
+#NOP --- Knight specific settings;
+
+
+#class {drax_knight} {close}

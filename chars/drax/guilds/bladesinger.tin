@@ -1,0 +1,7 @@
+#class {drax_bladesinger} {kill}
+#class {drax_bladesinger} {open}
+
+#NOP --- Bladesinger specific settings;
+
+
+#class {drax_bladesinger} {close}

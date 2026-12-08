@@ -1,0 +1,7 @@
+#class {drax_gentech} {kill}
+#class {drax_gentech} {open}
+
+#NOP --- Gentech specific settings;
+
+
+#class {drax_gentech} {close}

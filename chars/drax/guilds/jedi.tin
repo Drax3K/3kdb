@@ -1,0 +1,7 @@
+#class {drax_jedi} {kill}
+#class {drax_jedi} {open}
+
+#NOP --- Jedi specific settings;
+
+
+#class {drax_jedi} {close}
