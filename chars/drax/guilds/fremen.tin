@@ -2,6 +2,10 @@
 #class {drax_fremen} {open}
 
 #NOP --- Fremen specific settings;
+#alias rl {#read chars/$user/guilds/fremen.tin}
 
+#showme {<bfa>╔══════════════════════════════════╗<088>}
+#showme {<bfa>║ <fff>FREMEN STILLSUIT <afa>ONLINE<088>          <bfa>║<088>}
+#showme {<bfa>╚══════════════════════════════════╝<088>}
 
 #class {drax_fremen} {close}

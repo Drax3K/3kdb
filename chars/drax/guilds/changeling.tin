@@ -2,6 +2,10 @@
 #class {drax_changeling} {open}
 
 #NOP --- Changeling specific settings;
+#alias rl {#read chars/$user/guilds/changeling.tin}
 
+#showme {<bfa>╔══════════════════════════════════╗<088>}
+#showme {<bfa>║ <fff>CHANGELING SLIME <afa>ONLINE<088>          <bfa>║<088>}
+#showme {<bfa>╚══════════════════════════════════╝<088>}
 
 #class {drax_changeling} {close}

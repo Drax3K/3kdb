@@ -2,6 +2,10 @@
 #class {drax_mage} {open}
 
 #NOP --- Mage specific settings;
+#alias rl {#read chars/$user/guilds/mage.tin}
 
+#showme {<bfa>╔══════════════════════════════════╗<088>}
+#showme {<bfa>║ <fff>MAGE SPELLBOOK <afa>ONLINE<088>            <bfa>║<088>}
+#showme {<bfa>╚══════════════════════════════════╝<088>}
 
 #class {drax_mage} {close}

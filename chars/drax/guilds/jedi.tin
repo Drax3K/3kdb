@@ -2,6 +2,10 @@
 #class {drax_jedi} {open}
 
 #NOP --- Jedi specific settings;
+#alias rl {#read chars/$user/guilds/jedi.tin}
 
+#showme {<bfa>╔══════════════════════════════════╗<088>}
+#showme {<bfa>║ <fff>JEDI POWERS <afa>ONLINE<088>               <bfa>║<088>}
+#showme {<bfa>╚══════════════════════════════════╝<088>}
 
 #class {drax_jedi} {close}

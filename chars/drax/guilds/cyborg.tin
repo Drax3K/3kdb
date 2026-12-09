@@ -2,6 +2,10 @@
 #class {drax_cyborg} {open}
 
 #NOP --- Cyborg specific settings;
+#alias rl {#read chars/$user/guilds/cyborg.tin}
 
+#showme {<bfa>╔══════════════════════════════════╗<088>}
+#showme {<bfa>║ <fff>CYBORG SYSTEMS <afa>ONLINE<088>            <bfa>║<088>}
+#showme {<bfa>╚══════════════════════════════════╝<088>}
 
 #class {drax_cyborg} {close}

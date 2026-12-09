@@ -2,6 +2,10 @@
 #class {drax_monk} {open}
 
 #NOP --- Monk specific settings;
+#alias rl {#read chars/$user/guilds/monk.tin}
 
+#showme {<bfa>╔══════════════════════════════════╗<088>}
+#showme {<bfa>║ <fff>MONK SPIRITUALITY <afa>ONLINE<088>         <bfa>║<088>}
+#showme {<bfa>╚══════════════════════════════════╝<088>}
 
 #class {drax_monk} {close}

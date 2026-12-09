@@ -2,6 +2,10 @@
 #class {drax_psicorps} {open}
 
 #NOP --- Psicorps specific settings;
+#alias rl {#read chars/$user/guilds/psicorps.tin}
 
+#showme {<bfa>╔══════════════════════════════════╗<088>}
+#showme {<bfa>║ <fff>PSICORPS NEURAL IMPLANT <afa>ONLINE<088>   <bfa>║<088>}
+#showme {<bfa>╚══════════════════════════════════╝<088>}
 
 #class {drax_psicorps} {close}

@@ -2,6 +2,10 @@
 #class {drax_knight} {open}
 
 #NOP --- Knight specific settings;
+#alias rl {#read chars/$user/guilds/knight.tin}
 
+#showme {<bfa>╔══════════════════════════════════╗<088>}
+#showme {<bfa>║ <fff>KNIGHT CODE<afa>ONLINE<088>                <bfa>║<088>}
+#showme {<bfa>╚══════════════════════════════════╝<088>}
 
 #class {drax_knight} {close}
