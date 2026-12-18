@@ -2,10 +2,46 @@
 #class {drax_cyborg} {open}
 
 #NOP --- Cyborg specific settings;
-#alias rl {#read chars/$user/guilds/cyborg.tin}
+#alias rl {#read chars/$user/guilds/cyborg.tin;#read chars/$user/aliases.tin;#read chars/$user/actions.tin}
 
 #showme {<bfa>╔══════════════════════════════════╗<088>}
 #showme {<bfa>║ <fff>CYBORG SYSTEMS <afa>ONLINE<088>            <bfa>║<088>}
 #showme {<bfa>╚══════════════════════════════════╝<088>}
+
+#NOP Ktrig and Reflex defaults;
+clear_ref;
+clear_ktrig;
+
+
+
+#send {!ktrig wrap/decompose/divvy coins/get coins/keep coffin/exa stone};
+
+#send {!reflex add gp1 <30% unwrap};
+#send {!reflex add gp1 <30% decompose};
+
+
+#NOP Scaler Changer
+#var trans_scaler 110
+#var mahjongg_scaler 90
+#var aegis_scaler 80
+#var zell_scaler 110
+#var alphabet_scaler 150
+#var chess_scaler 100
+
+#action {{AREA NAME: Mahjongg}} {#send scaler $mahjongg_scaler;#var area Mahjongg;#echo {<139>Scaler has been set to $mahjongg_scaler.<088>}} {1};
+#action {{AREA NAME: Hotel Transylvania}} {#send scaler $trans_scaler;#var area Hotel Transylvania;#echo {<139>Scaler has been set to $trans_scaler.<088>}} {1};
+#action {{AREA NAME: Aegis Global}} {#send scaler $aegis_scaler;#var area Aegis Global;#echo {<139>Scaler has been set to $aegis_scaler.<088>}} {1};
+#action {{AREA NAME: Zelligar's Castle}} {#send scaler $zell_scaler;#var area Zelligar's Castle;#echo {<139>Scaler has been set to $zell_scaler.<088>}} {1};
+#action {{AREA NAME: Alphabet Land}} {#send scaler $alphabet_scaler;#var area Alphabet Land;#echo {<139>Scaler has been set to $alphabet_scaler.<088>}} {1};
+#action {{AREA NAME: Chess Board}} {#send scaler $chess_scaler;#var area Chess Board;#echo {<139>Scaler has been set to $chess_scaler.<088>}} {1};
+
+#NOP Aliases;
+
+#alias {decon %1} {#send !deconstruct %1}
+
+#NOP Actions;
+
+#action {As you complete the last task again, you erase the slum cleanup mission.} {say slum cleanup};
+#action {As you complete the last task again, you erase the sewer cleanup} {say sewer cleanup};
 
 #class {drax_cyborg} {close}

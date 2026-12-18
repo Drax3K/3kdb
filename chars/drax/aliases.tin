@@ -1,8 +1,9 @@
 #class {player_aliases} {kill}
 #class {player_aliases} {open}
 
-#NOP -- Player specific aliases;
+#NOP -- Player specific aliases to use accross all gswaps;
 
-
+#alias {clear_ref} {reflex clear}
+#alias {clear_ktrig} {ktrig CLEAR}
 
 #class {player_aliases} {close}

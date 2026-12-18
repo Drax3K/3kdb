@@ -10,6 +10,16 @@
 #NOP -- Load Common files;
 #NOP -- _load_3kdb_common is located in common/config.tin;
 #read common/index.tin;
+#config mouse on
+
+#NOP #substitute {-D-_} {};
+#NOP #substitute {-X-_} {};
+
+#SUBSTITUTE {-D-_%1%a%s-D-_} {<dca>%1<088>} {5};
+#SUBSTITUTE {-X-_%sThere are %1 obvious exits: %2\n%a%s-X-_} {$theme[room][exits]There are %1 obvious exits: %2\n%3<088>} {6};
+
+#GAG {^$};
+
 #if {"$guild" == "bard"} {#delay {10} {#read chars/$user/guilds/bard.tin}};
 #if {"$guild" == "bladesinger"} {#delay {10} {#read chars/$user/guilds/bladesinger.tin}};
 #if {"$guild" == "changeling"} {#delay {10} {#read chars/$user/guilds/changeling.tin}};
