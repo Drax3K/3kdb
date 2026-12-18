@@ -36,17 +36,26 @@
     #delay {bag_gag} {#class {bag_gag} {kill}} {4};
 };
 
+#NOP -- @bag_first{}: the first bag the bag loops use. A character's bagcount can set bag_first to 2 when bag 1 is;
+#NOP -- something that answers to bag but isn't one, like the Celestial Satchel of Balance (food and zodiac souls only);
+#function {bag_first} {
+    #if {&{bag_first} && "$bag_first" == "2"} {
+        #return 2;
+    };
+    #return 1;
+};
+
 #NOP -- .bagloop <bags>: put all in bag <bags>;
 #alias {.bagloop} {
     .bag_gag;
-    #loop %1 1 bagloop_i {put all in bag $bagloop_i};
+    #loop %1 @bag_first{} bagloop_i {put all in bag $bagloop_i};
 };
 
 #alias {bagall} {
     .bag_gag;
     #var bagsFull 1;
     #format tmpBagCount {%d} %0;
-    #loop $tmpBagCount 1 tmpBag {
+    #loop $tmpBagCount @bag_first{} tmpBag {
         put all in bag $tmpBag
     };
     #line oneshot #action {You put %* in %*.} {#var bagsFull 0};
@@ -56,7 +65,7 @@
 #alias {unbagall} {
     #format tmpBagCount {%d} %0;
     drop all;
-    #loop 1 $tmpBagCount tmpBag {
+    #loop @bag_first{} $tmpBagCount tmpBag {
         get all from bag $tmpBag;drop all
     };
     #var bagsFull 0;
@@ -136,14 +145,79 @@
         #var corpses[inventory] 0;
         #NOP -- The cooler line in the listing sets this back to 1 (modules/corpsemanager);
         #var inventory[cooler] 0;
+        #NOP -- Same for the freezer line;
+        #var inventory[freezer] 0;
+        #NOP -- And the satchel line (common/actions.tin), for toggle eat_pride;
+        #var inventory[satchel] 0;
         #send i;
         #delay 2
         {
             #var corpse_check 0;
             #var inventory_check 0;
             .cooler_after_inventory;
+            .freezer_after_inventory;
         };
     };
+};
+
+#NOP -- .inv_quiet: hide the next inventory listing, however much you carry. Run it just before the i, like;
+#NOP -- the login one in defaults_on (common/config.tin). The listing starts at its " # Item" header, or for;
+#NOP -- necros at the phylactery or wielded weapon line, and ends at the first blank line after it. The;
+#NOP -- burdened line under it goes too. These are #gag, so the inventory actions still see every line.;
+#NOP -- .inv_quiet show hides nothing and only notes when the listing came (inv_quiet_seen).;
+#NOP -- If no listing comes in 8 seconds, nothing is hidden any more;
+#alias {.inv_quiet} {
+    .inv_quiet_off;
+    #if {"%1" == "show"} {
+        #var inv_quiet_mode show;
+    } {
+        #var inv_quiet_mode hide;
+    };
+    #class {inv_quiet} {open};
+    #action {{^ # Item$}} {.inv_quiet_on} {1};
+    #action {{(?i)^$user's .*Phylactery}} {.inv_quiet_on} {1};
+    #action {{^Wielded Weapon: }} {.inv_quiet_on} {1};
+    #if {"$inv_quiet_mode" == "hide"} {
+        #NOP -- The necro i alias checks the chest in a quick trance first;
+        #gag {^* You blink into unconsciousness *$};
+        #gag {^* You recover your senses *$};
+    };
+    #class {inv_quiet} {close};
+    #delay {inv_quiet} {.inv_quiet_off} {8};
+};
+
+#NOP -- The header line: hide every line from here on, the header too, until the blank line. inv_quiet_seen is;
+#NOP -- when, so code waiting for the login listing knows it came;
+#alias {.inv_quiet_on} {
+    #format inv_quiet_seen {%T};
+    #if {"$inv_quiet_mode" == "show"} {
+        #delay {inv_quiet} {.inv_quiet_off} {0};
+    } {
+        #class {inv_quiet_list} {kill};
+        #class {inv_quiet_list} {open};
+        #gag {%*};
+        #action {{^\s*$}} {.inv_quiet_tail} {1};
+        #class {inv_quiet_list} {close};
+    };
+};
+
+#NOP -- The blank line ends the listing. A class is killed on a delay, not inside its own action. The burdened;
+#NOP -- line and the blank lines around it are hidden for 1 second more;
+#alias {.inv_quiet_tail} {
+    #line gag;
+    #class {inv_quiet_tail} {kill};
+    #class {inv_quiet_tail} {open};
+    #gag {{^\s*$}};
+    #gag {{^You are (?:lightly burdened|burdened|encumbered|heavily loaded|over taxed|collapsing under your load)\.?\s*$}};
+    #class {inv_quiet_tail} {close};
+    #delay {inv_quiet} {.inv_quiet_off} {0};
+    #delay {inv_quiet_tail} {#class {inv_quiet_tail} {kill}} {1};
+};
+
+#alias {.inv_quiet_off} {
+    #class {inv_quiet} {kill};
+    #class {inv_quiet_list} {kill};
+    #undelay {inv_quiet};
 };
 
 #alias {autocollect} {
@@ -194,6 +268,17 @@
     #class player_private kill;
     #class player_status kill;
     #class player_tickers kill;
+};
+
+#NOP -- Save variables like ld, then drop this session and have the menu log in the named character;
+#alias {swt} {
+    #if {"%1" == ""} {
+        #echo {<ffa>swt <character>: save and leave this one linkdead, then log in to that one<088>};
+        #return;
+    };
+    _variable_export;
+    #gts {#format menu_swt {%l} {%1}};
+    #delay 1 {#zap};
 };
 
 #alias .reload {
@@ -320,6 +405,8 @@
     #echo {<dfa>Please wait...<088>};
     #echo {<dfa>----------------------------------------------------<088>};
     
+    _guild_lists_swap %0;
+
     #NOP -- Clear the screen and kill all drawing classes;
     #screen clear all;
     #map flag vtmap off;

@@ -3,13 +3,19 @@
 
 #NOP -- bagcount: count your bags and run bagset with the total. Bags are the Chaos Mall shopping bags,;
 #NOP -- the Bags of Honey Nut Clusters and the Celestial Satchel of Balance, which answers to bag too. With;
-#NOP -- the satchel it is dropped, picked up and kept again first. Runs on its own 10 seconds after login;
-#NOP -- (tickers.tin), abagsoff turns that off. Sends the game's own i, so the i alias extras don't run;
+#NOP -- the satchel it is dropped, picked up and kept again first. The satchel alone counts as no bags.;
+#NOP -- Sends the game's own i, so the i alias extras don't run. bagcount quiet hides the listing;
 #alias {bagcount} {
-    #if {"$incombat" == "1"} {
-        #delay {bags_count} {bagcount} {10};
-        #return;
+    .bagcount_watch;
+    #if {"%1" == "quiet"} {
+        .inv_quiet;
     };
+    #send {i};
+    #delay {bags_count} {.bagcount_done} {3};
+};
+
+#NOP -- .bagcount_watch: count the bag lines of the next inventory listing, until .bagcount_done;
+#alias {.bagcount_watch} {
     #var bagc[total] 0;
     #var bagc[satchel] 0;
     #NOP -- Matches both inventory styles: " *Bag of Honey Nut Clusters" (necromancer) and;
@@ -22,29 +28,98 @@
             #var bagc_n 1;
         };
         #math bagc[total] {$bagc[total] + $bagc_n};
-        #regex {%%4} {Satchel} {#var bagc[satchel] 1};
+        #NOP -- This takes the satchel line before common's action can, so it sets inventory[satchel] (toggle eat_pride) too;
+        #regex {%%4} {Satchel} {
+            #var bagc[satchel] 1;
+            #var inventory[satchel] 1;
+        };
+    } {1};
+    #NOP -- In a shop, i is the sell list, one row each: "5  : *Bag of Honey Nut Clusters   keeping";
+    #action {^{\d+}{\s+}: {\*}{a Chaos Mall shopping bag|Bag of Honey Nut Clusters|Celestial Satchel of Balance}{\s+}{keeping|\d+}{\s*}$} {
+        #math bagc[total] {$bagc[total] + 1};
+        #NOP -- This takes the satchel line before common's action can, so it sets inventory[satchel] (toggle eat_pride) too;
+        #regex {%%4} {Satchel} {
+            #var bagc[satchel] 1;
+            #var inventory[satchel] 1;
+        };
     } {1};
     #class {bagcount_list} {close};
-    #send {i};
-    #delay {bags_count} {.bagcount_done} {3};
+};
+
+#NOP -- At login (tickers.tin) the bags are counted from the hidden login i (toggle login_inventory, common/config.tin).;
+#NOP -- inv_quiet_seen is when that listing came in (common/aliases.tin). With the toggle off there was none, so;
+#NOP -- bagcount sends its own i, hidden too unless toggle hide_login_inventory is off;
+#alias {.bagcount_login} {
+    #format bagc_now {%T};
+    #if {&{inv_quiet_seen}} {
+        #math bagc_age {$bagc_now - $inv_quiet_seen};
+    } {
+        #var bagc_age 999;
+    };
+    #if {$bagc_age <= 15} {
+        .bagcount_done;
+    } {
+        #class {bagcount_list} {kill};
+        #if {"$toggles[hide_login_inventory]" != "0"} {
+            bagcount quiet;
+        } {
+            bagcount;
+        };
+    };
 };
 
 #alias {.bagcount_done} {
     #class {bagcount_list} {kill};
-    #if {$bagc[total] < 1} {
-        #echo {<ceb>Bag count:<088> no bags found, bagset left as it is.};
+    #NOP -- The satchel alone isn't a bag. Only count it when there are real bags too;
+    #math bagc[real] {$bagc[total] - $bagc[satchel]};
+    #if {$bagc[real] < 1} {
+        #var bagcount 0;
+        #var bag_first 1;
+        #echo {<ceb>Bag count:<088> no bags found, bag count set to 0.};
+        .bag1_nobags;
         #return;
     };
+    #NOP -- The satchel answers to bag too, and only takes food and zodiac souls. Dropped and picked up again it;
+    #NOP -- is bag 1, so bag_first 2 makes bag1, bag2 and the rest start after it (common/aliases.tin reads it too);
     #if {$bagc[satchel]} {
         #send {drop satchel};
         #send {get satchel};
         #send {keep satchel};
+        #var bag_first 2;
+    } {
+        #var bag_first 1;
     };
     bagset $bagc[total];
+    #NOP -- a count of 0 earlier (.bag1_nobags) took bag1 out of corpsetrig, so put it back. bag1 isn't in;
+    #NOP -- corpseList, so corpsetrig+ adds it on the second try, like the trigsets in aliases.tin.;
+    #NOP -- Only a set that bags its loot gets it back. The plain, Section Z and party sets never bag, and;
+    #NOP -- right after a login the set isn't known yet, so the next bot start picks it;
+    #var bagc_trigset {$jesse_trigset};
+    #regex {$bagc_trigset} {^(donate|sewers)$} {
+        #list corpseActions indexate name;
+        #list corpseActions find {bag1} bagc_at;
+        #if {$bagc_at < 1} {
+            corpsetrig+ bag1;
+            corpsetrig+ bag1;
+        };
+    };
     #if {$bagc[satchel]} {
         #echo {<ceb>Bag count:<088> $bagc[total] bags, the satchel included.};
     } {
         #echo {<ceb>Bag count:<088> $bagc[total] bags.};
+    };
+};
+
+#NOP -- No bags (bagcount 0 or unset): bag1 has nothing to fill, so take it out of corpsetrig. The trigsets that;
+#NOP -- add bag1 (aliases.tin) run this after, so it stays out until bags are counted again;
+#alias {.bag1_nobags} {
+    #format bagc_have {%d} {$bagcount};
+    #if {$bagc_have < 1} {
+        #list corpseActions indexate name;
+        #list corpseActions find {bag1} bagc_at;
+        #if {$bagc_at > 0} {
+            corpsetrig- bag1;
+        };
     };
 };
 

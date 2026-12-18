@@ -36,6 +36,7 @@ Anything in a grey box is something to type or paste. `byron` is an example, so 
   - [It asks "Are you the owner of that character"](#it-asks-are-you-the-owner-of-that-character)
   - [What does the linkdead timer on the menu mean?](#what-does-the-linkdead-timer-on-the-menu-mean)
   - [How do I refresh my linkdead timers?](#how-do-i-refresh-my-linkdead-timers)
+  - [How do I switch to another character without the menu?](#how-do-i-switch-to-another-character-without-the-menu)
   - [Why don't I see the next reboot time?](#why-dont-i-see-the-next-reboot-time)
   - [The menu says "No characters yet", but I've added some](#the-menu-says-no-characters-yet-but-ive-added-some)
   - [I see the TinTin++ welcome screen instead of the menu](#i-see-the-tintin-welcome-screen-instead-of-the-menu)
@@ -46,6 +47,7 @@ Anything in a grey box is something to type or paste. `byron` is an example, so 
   - [How do I find a command?](#how-do-i-find-a-command)
   - [How do I see what's changed in 3kdb?](#how-do-i-see-whats-changed-in-3kdb)
   - [How do I walk somewhere?](#how-do-i-walk-somewhere)
+  - [How do I add my own place to go?](#how-do-i-add-my-own-place-to-go)
   - [The map is showing the wrong place](#the-map-is-showing-the-wrong-place)
   - [How do I log out?](#how-do-i-log-out)
   - [How do I close the whole program?](#how-do-i-close-the-whole-program)
@@ -56,6 +58,7 @@ Anything in a grey box is something to type or paste. `byron` is an example, so 
   - [How do I use the mouse?](#how-do-i-use-the-mouse)
   - [How do I change colours?](#how-do-i-change-colours)
   - [How do I hide the map?](#how-do-i-hide-the-map)
+  - [How do I change what the data panel shows?](#how-do-i-change-what-the-data-panel-shows)
   - [How do I make the chat window bigger?](#how-do-i-make-the-chat-window-bigger)
   - [How do I hide combat spam?](#how-do-i-hide-combat-spam)
   - [How do I turn a feature on or off?](#how-do-i-turn-a-feature-on-or-off)
@@ -63,6 +66,7 @@ Anything in a grey box is something to type or paste. `byron` is an example, so 
   - [Where are my chat logs?](#where-are-my-chat-logs)
   - [How do I hide someone from my chat window?](#how-do-i-hide-someone-from-my-chat-window)
   - [How do I post my chat to Discord?](#how-do-i-post-my-chat-to-discord)
+  - [How do I get sounds for tells, chat and bots?](#how-do-i-get-sounds-for-tells-chat-and-bots)
   - [What is a wizard?](#what-is-a-wizard)
 - [Bots and the deadman timer](#bots-and-the-deadman-timer)
   - [Are bots allowed?](#are-bots-allowed)
@@ -286,6 +290,10 @@ You left that character linkdead, and it shows how long until the game boots it.
 
 Press **0** twice quickly on the menu.
 
+### How do I switch to another character without the menu?
+
+Type `swt <character>` in the game, such as `swt byron`. It runs `ld` on this character and logs the other one in for you. The character has to be on the menu already. See [Leaving the game](manual.md#leaving-the-game).
+
 ### Why don't I see the next reboot time?
 
 It appears after a character has logged in once.
@@ -351,11 +359,15 @@ Add words to search, or use `file`, `by <name>` or `since 2w`. `show` gives the 
 
 ### How do I walk somewhere?
 
-`speedruns` lists the places, and `go` walks you there:
+`speedruns` lists the places (`speedruns chaos` or `speedruns fan mob` to filter it), and `go` walks you there:
 
 ```text
 go shop
 ```
+
+### How do I add my own place to go?
+
+Add a line like `.add_speedrun {mytarget} {misc} {13717} {My description};` to your character's `aliases.tin`, with the room's vnum from `infoPane`. See [Add a speedrun](manual.md#add-a-speedrun), which also covers adding one for everyone.
 
 ### The map is showing the wrong place
 
@@ -409,7 +421,7 @@ Type `qq` to turn it on or off. Turn it off to select text normally.
 
 ### How do I change colours?
 
-`themes` lists them, and `theme <name>` switches. You may need to run `ld` and log back in to see all of it.
+`themes` lists them, and `theme <name>` switches. The themes are `default`, `bright`, `halloween`, `ocean`, `forest`, `ember` and `mono`. Your choice is saved for each character and stays after `ld`. You may need to run `ld` and log back in to see all of it.
 
 ```text
 theme bright
@@ -421,9 +433,17 @@ Type `hidemap`, and the data panel moves up into its space. `go`, `findhere` and
 
 `hidecaption` hides the data panel the same way and the map grows into its space, and `showcaption` brings it back. With both hidden, chat and game text use the full width.
 
+### How do I change what the data panel shows?
+
+Type `caption` to see what's on the panel and what you can add, then `caption+ <item>` or `caption- <item>`. There's a corpse line without the skulls (`corpses_plain`) and separate Bot Status, Playercheck, Loop and path lines for a running bot. `caption-layout joao` switches to a whole ready-made layout, and `caption-layout default` puts the standard one back. Eternals pick which epowers show with `caption-epowers`. Your choices are saved for each character. See [Data panel](manual.md#data-panel).
+
 ### How do I make the chat window bigger?
 
-Type `toggle halfchat` and the chat window takes the top half of the screen, with game text in the bottom half. For even more, `toggle bigchat` stretches it down to just above the HP bars and hides game text. That's still logged and kept in your scrollback, so type it again to go back and see what came in. See [Bigger chat window](manual.md#bigger-chat-window). See [Bigger chat window](manual.md#bigger-chat-window).
+Type `toggle halfchat` and the chat window takes the top half of the screen, with game text in the bottom half. For even more, `toggle bigchat` stretches it down to just above the HP bars and hides game text. That's still logged and kept in your scrollback, so type it again to go back and see what came in. See [Bigger chat window](manual.md#bigger-chat-window).
+
+### How do I hide the chat window?
+
+Type `hidechat`. Chat is still logged and the TELLS / PARTY / CLAN / GUILD / HM header still shows at the top (`toggle hidechat_header` hides that too). `hideticker` hides the Idle/Deadman box under it, and deadman keeps working. `showchat` and `showticker` bring them back. See [Hide the chat window](manual.md#hide-the-chat-window).
 
 ### How do I hide combat spam?
 
@@ -441,9 +461,11 @@ gag+ combat_generic
 
 Type `toggle kill_stats`. 3kdb stops checking `xp`, `coins` and `(cstats` after kills. Kills still count, but xp and coins earned show 0 in the XP tracker, bot stats and `3kReport`. Mages still check `coins` for their familiar. Type it again to turn them back on.
 
+To keep the tracking but not see the lines, use `toggle hide_kill_xp` and `toggle hide_kill_coins` instead, and `toggle hide_kill_eternal` for the Eternal `HP: ... Energy: ... G2L:` line. They only hide the lines: the checks still run and still count. To turn one kind of tracking off instead, use `toggle xp_tracking`, `toggle coins_tracking` or `toggle eternal_tracking`. They only hide or stop the checks 3kdb sends after a kill, so an `xp`, `coins` or `(hp` you type still shows.
+
 ### How do I change guild?
 
-Use `gswap <guild>` as usual, and 3kdb follows. You need the perk for it in the game.
+Use `gswap <guild>` as usual, and 3kdb follows. You need the perk for it in the game. Your strategies, mob kill actions, corpse actions, reflexes, ktrig, panic and repeat are kept for each guild, so swapping back puts them back. See [Guilds in the manual](manual.md#guilds).
 
 ### Where are my chat logs?
 
@@ -454,6 +476,20 @@ In `logs/<your system username>/chatlogs/`, inside your `3kdb` folder, one file 
 ```text
 blacklist+ <name>
 ```
+
+### How do I get sounds for tells, chat and bots?
+
+Tells ring the terminal bell. For real sounds, turn on any of these:
+
+```text
+toggle sound_tell
+toggle sound_chat
+toggle sound_bot
+```
+
+`sound_tell` plays a sound for tells in place of the bell, `sound_chat` for each channel line (party, clan, guild and the rest), and `sound_bot` when a bot finishes. They're off to start and saved for each character. To stop tells ringing the bell, turn off `bell_tell` (on to start). The sounds are in `common/sounds/`, so you can swap in your own `tell.wav`, `chat.wav` or `bot.wav`.
+
+They need a sound player. Most Ubuntu desktops already have one (paplay or aplay), WSL uses Windows' own, and a Mac uses afplay. Otherwise install ffmpeg (`sudo apt install ffmpeg`). With no player, tells still ring the bell, and turning a sound on tells you so.
 
 ### How do I post my chat to Discord?
 
@@ -479,7 +515,7 @@ help rules
 
 ### How do I start a bot?
 
-`botlist` shows them. `+` walks to the start and begins, and `-` checks first:
+`botlist` shows them (`botlist chaos` or `botlist fan dun` to filter it). `+` walks to the start and begins, and `-` checks first:
 
 ```text
 +turkeys

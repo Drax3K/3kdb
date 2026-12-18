@@ -4,22 +4,36 @@
 #NOP -- Bot Config;
 #alias {.pre_fight_check} {#NOP};
 #NOP -- When a bot starts (+name or the bcy cycler) the corpsetrig and strategy follow the area:;
-#NOP --   sewers: mycorpsetrig-sewers (ground loot whitelist, bags, strategy call and spark_prime).;
-#NOP --   jesse_donate_bots (exact names): mycorpsetrig-donates (bags the loot, strategy call and spark_prime).;
-#NOP --   jesse_donate_full_bots (exact names): mycorpsetrig-donates with the full mystrategy.;
+#NOP --   sewers: mycorpsetrig-sewers (ground loot whitelist, bags, strategy call and illume).;
+#NOP --   jesse_donate_bots (exact names): mycorpsetrig-donates (bags the loot, strategy call and illume).;
+#NOP --   jesse_donate_full_bots (exact names, every Banshee's Lair and Hotel Transylvania bot): mycorpsetrig-donates with the full mystrategy.;
 #NOP --   jesse_xp_bots (names starting with these): the mycorpsetrig actions and the full mystrategy.;
+#NOP --   sectionz bots (names starting with sectionz): mycorpsetrig-sz (the mycorpsetrig actions and the capsules) and the full mystrategy.;
+#NOP --   zodiac bots (zodiacs*, spitering): the same as the xp bots, plus zsatchel when you carry the satchel.;
+#NOP --   lucky-charms: the mycorpsetrig actions (no bag1), strategy call and illume. rolm follows the rod;
+#NOP --   (.jrolm_strategy_check in heartbeat.tin), so it's on only while the rod is wielded.;
 #NOP --   Any other bot: left as it is, so whatever you set last stays.;
 #NOP -- Each only switches when the set changes;
-#var jesse_donate_bots {catacombs|catacombs2|pol|pol2|pol3|land|land2|hippies|icyblue|chin1|chin2};
-#var jesse_donate_full_bots {banshees|banshees13};
+#var jesse_donate_bots {catacombs|catacombs2|murus1|pol|pol2|pol3|land|land2|hippies|icyblue|chin1|chin2};
+#var jesse_donate_full_bots {banshees|banshees12|banshees13|banshees2|banshees3|hoteltrans|hoteltrans2|hoteltrans3};
 #var jesse_xp_bots {banshees|zodiacs|spitering|aegis|sectionz|mahjong};
 #alias {.pre_bot_check} {
     #var jesse_bot_kind other;
     #regex {$bot[alias]} {^{$jesse_xp_bots}} {#var jesse_bot_kind xp};
+    #regex {$bot[alias]} {^{zodiacs|spitering}} {#var jesse_bot_kind zodiacs};
     #regex {$bot[alias]} {^{$jesse_donate_bots}$} {#var jesse_bot_kind donate};
     #regex {$bot[alias]} {^{$jesse_donate_full_bots}$} {#var jesse_bot_kind donate_full};
     #if {"$bot[alias]" == "sewers"} {
         #var jesse_bot_kind sewers;
+    };
+    #if {"$bot[alias]" == "lucky-charms"} {
+        #var jesse_bot_kind lucky;
+    };
+    #regex {$bot[alias]} {^sectionz} {#var jesse_bot_kind sz};
+    #NOP -- still in a party with mycorpsetrig-party on: keep it and the party strategy, so the trips stay off;
+    #if {"$jparty_mode" == "1" && &party[member][] > 0} {
+        #echo {<faa>Party: still in a party, keeping mycorpsetrig-party (no corpse, shop, gypsy, coin or reagent trips).<088>};
+        #return;
     };
     #switch {"$jesse_bot_kind"} {
         #case {"sewers"} {
@@ -48,11 +62,76 @@
                 mystrategy;
             };
         };
+        #case {"sz"} {
+            #if {"$jesse_trigset" != "sz"} {
+                .mycorpsetrig_sz;
+            };
+            #if {"$jesse_strat" != "full"} {
+                mystrategy;
+            };
+        };
+        #case {"lucky"} {
+            #if {"$jesse_trigset" != "normal"} {
+                .mycorpsetrig_list;
+            };
+            #if {"$jesse_strat" != "lucky"} {
+                #var jesse_strat lucky;
+                strategy-clear;
+                strategy call;
+                strategy illume;
+                .jrolm_strategy_check;
+            };
+        };
+        #NOP -- zodiac bots: the mycorpsetrig actions, plus zsatchel when you carry the Celestial Satchel of;
+        #NOP -- Balance (bagc[satchel], bagcount.tin);
+        #case {"zodiacs"} {
+            #if {"$jesse_trigset" != "zodiacs"} {
+                .mycorpsetrig_list;
+                #var jesse_trigset zodiacs;
+                #if {"$bagc[satchel]" == "1"} {
+                    corpsetrig+ zsatchel;
+                };
+            };
+            #if {"$jesse_strat" != "full"} {
+                mystrategy;
+            };
+        };
     };
 };
 
 #alias {.check_death} {#NOP};
 
 
+
+#NOP -- Section Z toggles for jesse. A fresh login (not a return from linkdeath) turns sz_dev back on. It runs;
+#NOP -- after defaults_on loads the saved toggles, or they would turn it off again;
+#if {"$login_linkdeath" != "1"}
+{
+    #delay 1
+    {
+        #var toggles[sz_dev] 1;
+    };
+};
+
+#NOP -- When a Section Z bot finishes (BOT COMPLETE shows before .stop, so bot[alias] is still set) with;
+#NOP --   sz_dev on and the bot is sectionz-40, it visited the Developer, so sz_dev goes off for the rest of;
+#NOP --   this login and later runs pause out to the arcade without him (common .sz_finish).;
+#NOP -- Priority 9 so the kayos and abyss bots' own BOT COMPLETE actions still win on their runs;
+#action {^------- BOT COMPLETE -----}
+{
+    #var jesse_szbot 0;
+    #regex {$bot[alias]} {^sectionz{|-fast|-20|-40}$} {#var jesse_szbot 1};
+    #if {$jesse_szbot}
+    {
+        #if {"$toggles[sz_dev]" != "0"}
+        {
+            #if {"$bot[alias]" == "sectionz-40"}
+            {
+                #var toggles[sz_dev] 0;
+                .szin_echo {first sectionz-40 of this login is done, sz_dev is off until you log in again.};
+            };
+        };
+    };
+} {9};
 
 #class {player_config} {close};

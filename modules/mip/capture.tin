@@ -15,6 +15,7 @@ Built by Balthus - heavily tweaked by Byron with a few donations from Inix
 };
 #UNVAR {temp[digit]};
 #FORMAT {mip[backslash]} {%a} {92};
+#FORMAT {mip[esc]} {%a} {27};
 #VAR {mip[refeed]} {0};
 
 #NOP ***** Tell MUD to send MIP *************;
@@ -34,13 +35,65 @@ Built by Balthus - heavily tweaked by Byron with a few donations from Inix
 	#VAR {mip[refeed]} {0};
 };
 
+#NOP ***** Join MIP lines cut in two *********;
+#NOP -- The game sometimes sends a telnet GA in the middle of a MIP line. tt++ then takes the first half as a;
+#NOP -- whole line, and the second half shows as text (like lls~exa #N/search #N). .mipHold keeps the first;
+#NOP -- half and catches the next line. .mipJoin puts the two back together when they make a whole MIP line.;
+#NOP -- If they don't, each half goes on as it came. mip[nohold] stops a line from being held twice;
+#VAR {mip[nohold]} {0};
+#VAR {mip[held]} {};
+#ALIAS {.mipHold} {
+	#VAR {mip[held]} {%1};
+	#VAR {mip[holdtries]} {3};
+	#LINE GAG;
+	#LINE ONESHOT #ACTION {~%*} {.mipJoin {%%0}} {1};
+};
+
+#NOP -- The GA can leave an empty line before the second half, so an empty line is passed over;
+#ALIAS {.mipJoin} {
+	#LINE GAG;
+	#IF {"%1" == "" && $mip[holdtries] > 0} {
+		#MATH {mip[holdtries]} {$mip[holdtries] - 1};
+		#LINE ONESHOT #ACTION {~%*} {.mipJoin {%%0}} {1};
+		#RETURN;
+	};
+	#VAR {mip[joined]} {$mip[held]%1};
+	#VAR {mip[joinok]} {0};
+	#REGEX {$mip[joined]} {^\#K\%$mip[id]{[0-9]{3}}{[A-Z]{3}}{.*}$} {
+		#VAR {mip[lentext]} {&3};
+		#REPLACE {mip[lentext]} {<} {_};
+		#FORMAT {mip[joinlen]} {%L} {$mip[lentext]};
+		#IF {$mip[joinlen] == &1 - 3} {#VAR {mip[joinok]} {1}};
+	};
+	#VAR {mip[nohold]} {1};
+	#IF {$mip[joinok]} {
+		#SHOWME {$mip[joined]};
+	} {
+		#SHOWME {$mip[held]};
+		#SHOWME {%1};
+	};
+	#VAR {mip[nohold]} {0};
+	#VAR {mip[held]} {};
+};
+
 #ACTION {~{\#K\%$mip[id](.{3})(.{3})(.*)}} {
     #if {"%0" == "%*\e[0m\e[0m%*" && !$mip[refeed]} {.mipRefeed {%0};#return};
+    #NOP -- Shorter than the length the game gave: the rest is coming on the next line;
+    #if {!$mip[nohold] && !$mip[refeed]} {
+        #NOP -- Game text like <g10> looks like a tt++ colour code to %L, so every < is swapped out before counting;
+        #VAR {mip[lentext]} {%4};
+        #REPLACE {mip[lentext]} {<} {_};
+        #FORMAT {mip[gotlen]} {%L} {$mip[lentext]};
+        #VAR {mip[wantlen]} {0};
+        #REGEX {%2} {^{[0-9]{3}}$} {#MATH {mip[wantlen]} {&1 - 3}};
+        #if {$mip[gotlen] < $mip[wantlen]} {.mipHold {%0};#return};
+    };
     #if {$mipdebug} {
         #show MIP: %3: %4;
     };
     
 	#VAR {mip[charcount]} {0};
+	#VAR {mip[inesc]} {0};
 	#VAR {mip[out]} {};
 	#VAR {mip[overflow]} {};
 	#VAR {mip[source]} {%0};
@@ -64,17 +117,34 @@ Built by Balthus - heavily tweaked by Byron with a few donations from Inix
 			#NOP -- and braces as backslash-x7B/x7D, none of which the game's length counts. Each stored;
 			#NOP -- backslash counts as half an extra character, so a game backslash or a semicolon adds 1;
 			#NOP -- and a brace adds 3 in all;
-			#IF {"$i" === "$mip[backslash]"} {#MATH {mip[delta]} {$mip[delta] + 0.5}};
+			#IF {!$mip[inesc] && "$i" === "$mip[backslash]"} {#MATH {mip[delta]} {$mip[delta] + 0.5}};
 			#IF {"${mip[char2]}${mip[char1]}${i}" == "x7B"} {#MATH {mip[delta]} {$mip[delta] + 2.5}};
 			#IF {"${mip[char2]}${mip[char1]}${i}" == "x7D"} {#MATH {mip[delta]} {$mip[delta] + 2.5}};
-			#IF {"$i" == ";" && "$mip[char1]" === "$mip[backslash]"} {#MATH {mip[delta]} {$mip[delta] + 0.5}};
+			#IF {!$mip[inesc] && "$i" == ";" && "$mip[char1]" === "$mip[backslash]"} {#MATH {mip[delta]} {$mip[delta] + 0.5}};
+			#NOP -- The game can put a colour code inside the MIP data without counting it in the length.;
+			#NOP -- Every character from the escape to the m that ends the code is skipped in the count.;
+			#NOP -- Those characters are also left out of the data, so a number never ends in a colour code.;
+			#VAR {mip[skipchar]} {0};
+			#IF {"$i" == "$mip[esc]"}
+			{
+				#VAR {mip[inesc]} {1};
+			};
+			#IF {$mip[inesc]}
+			{
+				#MATH {mip[delta]} {$mip[delta] + 1};
+				#VAR {mip[skipchar]} {1};
+				#IF {"$i" == "m"}
+				{
+					#VAR {mip[inesc]} {0};
+				};
+			};
 			#IF {$mip[charcount] <= $mip[delta]} {
 				#VAR {mip[%3][length]} {$mip[delta]};
-				#VAR {mip[out]} {${mip[out]}${i}};
+				#IF {!$mip[skipchar]} {#VAR {mip[out]} {${mip[out]}${i}}};
 			} {
 				#NOP -- delta can be a decimal from the half steps, and the regex needs a whole number;
 				#FORMAT {mip[deltaint]} {%d} {$mip[delta]};
-				#REGEXP {$mip[%3][data]} {^{.{$mip[deltaint]}}{.*}} {#VAR {mip[overflow]} &&2} {};
+				#REGEXP {$mip[%3][data]} {^{.{$mip[deltaint]}}{.*}} {#VAR {mip[overflow]} {&&2}} {};
 				#BREAK;
 			};
 			#VAR {mip[char2]} {$mip[char1]};
@@ -92,7 +162,9 @@ Built by Balthus - heavily tweaked by Byron with a few donations from Inix
 	};
 } {1};
 
+#NOP -- A MIP line too short to have its length and code is always the first half of a cut line;
 #ACTION {{\#K\%$mip[id].*}} {
+	#if {!$mip[nohold] && !$mip[refeed]} {.mipHold {%1};#return};
 	#if {!$mip[refeed]} {.mipRefeed {%1}};
 } {2};
 
