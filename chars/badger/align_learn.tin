@@ -21,7 +21,7 @@
 } {4};
 
 #NOP -- Caps that keep every variable small. A very large variable crashes tt++ when it is copied.;
-#var mob_align_cfg {{max_mobs}{80}{max_areas}{300}{save_secs}{60}};
+#var mob_align_cfg {{max_mobs}{200}{max_areas}{550}{save_secs}{60}};
 #var mob_align_pending {};
 
 #alias {.mob_align_key} {
@@ -56,10 +56,15 @@
     #if {"$mob_align_k" == "" || "$mob_align_mob" == ""} {
         #return;
     };
+    #NOP -- A line cut short can leave only the article of the name, which is no mob;
+    #if {"$mob_align_mob" == "{a|an|the}"} {
+        #return;
+    };
     #if {&{mobAlign_$mob_align_k}} {
         #var mob_align_t {${mobAlign_$mob_align_k}};
     } {
         #if {&mobAlignAreas[] >= $mob_align_cfg[max_areas]} {
+            #echo {<faa>  Alignment list full ($mob_align_cfg[max_areas] areas), %1 was not saved. Raise max_areas in align_learn.tin.<088>};
             #return;
         };
         #var mob_align_t {};
@@ -68,6 +73,7 @@
         #return;
     };
     #if {"$mob_align_t[$mob_align_mob]" == "" && &mob_align_t[] >= $mob_align_cfg[max_mobs]} {
+        #echo {<faa>  Alignment list of this area is full ($mob_align_cfg[max_mobs] mobs), %1 was not saved.<088>};
         #return;
     };
     #var mob_align_t[$mob_align_mob] {%2};
@@ -196,7 +202,8 @@
     #var alscan_side {%1};
     #var alscan_line {};
     #class {align_scan_read} {open};
-    #action {^%*$} {.align_line {%%1}} {1};
+    #NOP -- Just under priority 1, so chat and the other hidden lines of the client are read first and none is lost.;
+    #action {^%*$} {.align_line {%%1}} {1.001};
     #class {align_scan_read} {close};
     #delay {align_scan_stop} {#class {align_scan_read} {kill}} {2};
 } {1};
@@ -230,6 +237,16 @@
 #alias {.align_mark} {
     #regex {%1} {{\[|corpse}} {
         #var alscan_hit {};
+    };
+    #if {"$alscan_hit" == ""} {
+        #return;
+    };
+    #NOP -- Something is what the game calls anyone you can't see, so it is told once per answer and never learned.;
+    #regex {%1} {{^Something$}} {
+        #var alscan_hit {};
+        #if {"%2" != "radiates"} {
+            #showme {  <faa>Something you can't see is in the room.<088>};
+        };
     };
     #if {"$alscan_hit" == ""} {
         #return;
@@ -384,7 +401,16 @@
 #NOP -- Names that end in a furniture word (sign, table, stools and the like) are never listed.;
 #NOP -- Room furniture answers the detect spells as well. Once kill gets the not a living thing answer, every name;
 #NOP -- from the last scan with that word in it is saved in alignItems and dalign leaves it out from then on.;
-#action {^%* is not a living thing.$} {.align_item {%1}} {5};
+#NOP -- While a bot is going for a mob, the line is about a dying body that still answers to its name, not furniture.;
+#NOP -- Then the bot's own step runs, which attacks the next one (.botNotLiving in common/bot/generic.tin).;
+#action {^%* is not a living thing.$} {
+    #if {"$bot[active]" == "1" && "$bot[foundmob]" == "1"} {
+        .botNotLiving;
+    };
+    #else {
+        .align_item {%1};
+    };
+} {5};
 
 #alias {.align_item} {
     #format alitem_word {%l} {%1};

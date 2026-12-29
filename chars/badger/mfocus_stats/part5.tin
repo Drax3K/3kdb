@@ -2,417 +2,482 @@
 
 #VARIABLE {mfl_slice}
 {
-    {golden phoenix} 
+    {an arcing spark of electricity} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {rounds} {59}
+        }
+    }
+    {an arovian honor guard} 
+    {
+        {blunt} 
+        {
+            {rounds} {32}
+        }
+        {last} {20811}
+    }
+    {an aspirant for the queen's favor} 
+    {
+        {blunt} 
+        {
+            {fail} {1}
+            {leaks} {5}
+            {rounds} {12}
+        }
+        {last} {20809}
+        {none} 
+        {
+            {leaks} {36}
+            {rounds} {219}
+        }
+    }
+    {an aviarol} 
+    {
+        {blunt} 
+        {
+            {rounds} {13}
+        }
+        {edged} 
+        {
+            {rounds} {4}
+        }
+        {last} {20813}
+    }
+    {an effriit} 
+    {
+        {blunt} 
+        {
+            {rounds} {12}
+        }
+        {edged} 
+        {
+            {rounds} {4}
+        }
+        {last} {20813}
+    }
+    {an egg nog elemental} 
+    {
+        {blunt} 
+        {
+            {rounds} {17}
+        }
+        {last} {20811}
+    }
+    {an elderly female piranha monkey} 
+    {
+        {blunt} 
+        {
+            {rounds} {1}
+        }
+        {last} {20813}
+    }
+    {an elven guardian (undead)} 
     {
         {blunt} 
         {
             {fail} {1}
             {leaks} {4}
-            {rounds} {5}
+            {rounds} {4}
         }
-        {last} {20808}
+        {last} {20811}
         {none} 
         {
-            {leaks} {15}
+            {leaks} {12}
+            {rounds} {53}
+        }
+    }
+    {an elysian chimera} 
+    {
+        {blunt} 
+        {
+            {rounds} {1}
+        }
+        {last} {20813}
+    }
+    {an enormous radioactive blob} 
+    {
+        {blunt} 
+        {
+            {rounds} {5}
+        }
+        {edged} 
+        {
+            {rounds} {17}
+        }
+        {last} {20810}
+    }
+    {an enslaved giant} 
+    {
+        {blunt} 
+        {
+            {rounds} {1}
+        }
+        {last} {20813}
+    }
+    {an escaped anaconda} 
+    {
+        {blunt} 
+        {
+            {rounds} {1}
+        }
+        {last} {20813}
+    }
+    {an expensive-looking whore} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {rounds} {22}
+        }
+    }
+    {an imp} 
+    {
+        {blunt} 
+        {
+            {rounds} {1}
+        }
+        {edged} 
+        {
+            {rounds} {1}
+        }
+        {last} {20813}
+    }
+    {an innkeeper is relaxing in his chair} 
+    {
+        {blunt} 
+        {
+            {rounds} {2}
+        }
+        {last} {20813}
+    }
+    {an orc bodyguard} 
+    {
+        {blunt} 
+        {
+            {rounds} {2}
+        }
+        {last} {20813}
+    }
+    {an orc commander} 
+    {
+        {blunt} 
+        {
+            {rounds} {1}
+        }
+        {last} {20813}
+    }
+    {an orc thief} 
+    {
+        {blunt} 
+        {
+            {rounds} {2}
+        }
+        {last} {20813}
+    }
+    {an pine scented elemental} 
+    {
+        {last} {20811}
+        {none} 
+        {
+            {rounds} {37}
+        }
+    }
+    {an usher} 
+    {
+        {blunt} 
+        {
+            {fail} {1}
+            {leaks} {3}
+            {rounds} {54}
+        }
+        {edged} 
+        {
+            {rounds} {2}
+        }
+        {last} {20810}
+        {none} 
+        {
+            {leaks} {2}
+            {rounds} {77}
+        }
+    }
+    {anaxcleos the mad, fallen titan lord of ambragon} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {leaks} {2}
+            {rounds} {25}
+        }
+    }
+    {ancient shadow dragon} 
+    {
+        {blunt} 
+        {
+            {rounds} {3}
+        }
+        {last} {20813}
+    }
+    {android 1.0} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {leaks} {1}
+            {rounds} {30}
+        }
+    }
+    {android 1.1} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {leaks} {1}
+            {rounds} {33}
+        }
+    }
+    {angry drow mob (about 470 members)} 
+    {
+        {blunt} 
+        {
+            {rounds} {49}
+        }
+        {last} {20809}
+    }
+    {apollo is picking some herbs} 
+    {
+        {blunt} 
+        {
+            {rounds} {1}
+        }
+        {last} {20813}
+    }
+    {apu} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {leaks} {1}
+            {rounds} {172}
+        }
+    }
+    {arcadia silvermoon} 
+    {
+        {blunt} 
+        {
+            {rounds} {3}
+        }
+        {last} {20813}
+    }
+    {auntie shrew} 
+    {
+        {blunt} 
+        {
+            {rounds} {1}
+        }
+        {last} {20813}
+    }
+    {baal \x7bhellfire\x7d} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {leaks} {9}
+            {rounds} {56}
+        }
+    }
+    {baby dragon} 
+    {
+        {blunt} 
+        {
+            {rounds} {26}
+        }
+        {edged} 
+        {
+            {rounds} {85}
+        }
+        {last} {20810}
+        {none} 
+        {
             {rounds} {46}
         }
     }
-    {gordon the guard} 
+    {bacchus is on his knees, examining a grape} 
     {
         {blunt} 
         {
             {rounds} {1}
         }
-        {last} {20809}
+        {last} {20813}
     }
-    {gorilla} 
+    {badger's evil twin} 
     {
         {blunt} 
         {
-            {rounds} {3}
+            {rounds} {31}
         }
-        {last} {20808}
+        {last} {20809}
     }
-    {green clad elf} 
+    {barker, mr. barker to you} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {rounds} {68}
+        }
+    }
+    {barrakith} 
+    {
+        {last} {20809}
+        {none} 
+        {
+            {rounds} {81}
+        }
+    }
+    {beavis is here picking his nose} 
     {
         {blunt} 
         {
             {rounds} {1}
         }
-        {last} {20809}
+        {last} {20813}
     }
-    {grey elephant} 
+    {beelz, the demon king [tough alerting wounding]} 
     {
-        {blunt} 
+        {last} {20801}
+        {none} 
         {
-            {rounds} {3}
+            {leaks} {14}
+            {rounds} {31}
         }
-        {last} {20808}
     }
-    {grundy} 
+    {beta} 
     {
-        {blunt} 
+        {last} {20810}
+        {none} 
         {
-            {rounds} {1}
+            {leaks} {2}
+            {rounds} {33}
         }
-        {last} {20809}
     }
-    {henri poilou, secretary} 
+    {bill gates} 
     {
-        {blunt} 
-        {
-            {rounds} {2}
-        }
-        {last} {20808}
-    }
-    {homer houston} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {homer moses} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {honey bunny} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {ice snake} 
-    {
-        {blunt} 
-        {
-            {rounds} {4}
-        }
-        {last} {20809}
-    }
-    {icodileies} 
-    {
-        {last} {20809}
+        {last} {20813}
         {none} 
         {
             {rounds} {1}
         }
     }
-    {in vitro egg (small)(tortured)} 
+    {bill the master gnome} 
     {
         {blunt} 
         {
             {rounds} {1}
         }
-        {last} {20809}
+        {last} {20813}
     }
-    {inquisitor chicken} 
+    {billybob} 
     {
         {blunt} 
         {
-            {rounds} {1}
+            {rounds} {78}
         }
-        {last} {20809}
+        {last} {20810}
     }
-    {james dean} 
+    {black chinese dragon} 
     {
-        {blunt} 
-        {
-            {rounds} {2}
-        }
-        {last} {20809}
-    }
-    {jed pigg} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {jed wackenbush} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {jerry lewis} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {jimmie dimmick} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {jody} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {joe cabot} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {jolene crudd} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {jolene hooker} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {jozelle clampett} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {jules winnfield} 
-    {
-        {blunt} 
-        {
-            {rounds} {2}
-        }
-        {last} {20809}
-    }
-    {king's horse} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {kirsten the midways barkeep} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20808}
-    }
-    {kujab the bartering dwarf} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {kylie kendrick : core guard captain} 
-    {
-        {last} {20809}
+        {last} {20811}
         {none} 
         {
-            {rounds} {3}
+            {leaks} {47}
+            {rounds} {174}
         }
     }
-    {lance} 
+    {black guard \x7bhellfire\x7d} 
     {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {larlene moses} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {linus maxwell} 
-    {
-        {last} {20809}
+        {last} {20810}
         {none} 
         {
-            {rounds} {1}
+            {leaks} {13}
+            {rounds} {75}
         }
     }
-    {loribelle handcock} 
+    {black ninja guard} 
     {
         {blunt} 
         {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {lorna greever, owner of purgatory} 
-    {
-        {blunt} 
-        {
-            {rounds} {2}
-        }
-        {last} {20808}
-    }
-    {lost soul} 
-    {
-        {blunt} 
-        {
-            {rounds} {3}
-        }
-        {last} {20808}
-    }
-    {lumbering ox} 
-    {
-        {last} {20808}
-        {none} 
-        {
-            {leaks} {19}
-            {rounds} {58}
-        }
-    }
-    {m516 patroller} 
-    {
-        {edged} 
-        {
-            {rounds} {5}
-        }
-        {last} {20809}
-    }
-    {magma tree} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20808}
-    }
-    {malfunctioning defense drone} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {marilyn roast} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20808}
-    }
-    {marsellus wallace} 
-    {
-        {blunt} 
-        {
-            {rounds} {2}
-        }
-        {last} {20809}
-    }
-    {martin o'dell (supervising)} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {marvin} 
-    {
-        {blunt} 
-        {
-            {rounds} {2}
-        }
-        {last} {20809}
-    }
-    {mary jo hickey} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {mary jo houston} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {master caine} 
-    {
-        {blunt} 
-        {
-            {rounds} {5}
+            {rounds} {12}
         }
         {edged} 
         {
-            {rounds} {5}
+            {rounds} {15}
         }
-        {last} {20808}
+        {last} {20807}
     }
-    {matt kelly, drummer for the dropkick murphys} 
+    {black patrol guard} 
+    {
+        {blunt} 
+        {
+            {rounds} {97}
+        }
+        {last} {20810}
+        {none} 
+        {
+            {rounds} {241}
+        }
+    }
+    {black patrol leader} 
+    {
+        {blunt} 
+        {
+            {rounds} {57}
+        }
+        {last} {20810}
+        {none} 
+        {
+            {rounds} {156}
+        }
+    }
+    {blue dolphin} 
+    {
+        {last} {20811}
+        {none} 
+        {
+            {leaks} {92}
+            {rounds} {292}
+        }
+    }
+    {brain} 
+    {
+        {last} {20811}
+        {none} 
+        {
+            {leaks} {20}
+            {rounds} {47}
+        }
+    }
+    {brutus the rat guardian} 
     {
         {blunt} 
         {
             {rounds} {1}
         }
-        {last} {20808}
+        {last} {20813}
     }
-    {maynard} 
+    {brytex the hill giant king} 
     {
         {blunt} 
         {
             {rounds} {2}
         }
-        {last} {20809}
-    }
-    {medlar guard captain (empowered)} 
-    {
-        {blunt} 
+        {last} {20811}
+        {none} 
         {
-            {rounds} {6}
+            {leaks} {94}
+            {rounds} {97}
         }
-        {last} {20809}
-    }
-    {meringue monster} 
-    {
-        {blunt} 
-        {
-            {rounds} {3}
-        }
-        {last} {20809}
     }
 }
 

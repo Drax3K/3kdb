@@ -1,0 +1,441 @@
+#CLASS {badger_mfocus_slice} OPEN
+
+#VARIABLE {mfl_slice}
+{
+    {minerva stands at the spindle, weaving some thread} 
+    {
+        {blunt} 
+        {
+            {rounds} {1}
+        }
+        {last} {20813}
+    }
+    {minotaur guard} 
+    {
+        {blunt} 
+        {
+            {rounds} {26}
+        }
+        {last} {20801}
+    }
+    {mr. ages} 
+    {
+        {blunt} 
+        {
+            {rounds} {1}
+        }
+        {last} {20813}
+    }
+    {mr. burns} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {leaks} {1}
+            {rounds} {27}
+        }
+    }
+    {mrs. brisby} 
+    {
+        {blunt} 
+        {
+            {rounds} {1}
+        }
+        {last} {20813}
+    }
+    {mrs. krabbappel} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {rounds} {22}
+        }
+    }
+    {ms. hoover} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {rounds} {20}
+        }
+    }
+    {muck monster} 
+    {
+        {blunt} 
+        {
+            {rounds} {122}
+        }
+        {edged} 
+        {
+            {rounds} {14}
+        }
+        {last} {20801}
+        {none} 
+        {
+            {rounds} {2056}
+        }
+    }
+    {mudman} 
+    {
+        {blunt} 
+        {
+            {rounds} {133}
+        }
+        {edged} 
+        {
+            {rounds} {14}
+        }
+        {last} {20801}
+        {none} 
+        {
+            {rounds} {2112}
+        }
+    }
+    {mulcifer \x7bempowered\x7d} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {leaks} {1}
+            {rounds} {35}
+        }
+    }
+    {mutant reactor worker} 
+    {
+        {blunt} 
+        {
+            {rounds} {1}
+        }
+        {last} {20813}
+    }
+    {native of the gamal islands} 
+    {
+        {blunt} 
+        {
+            {rounds} {14}
+        }
+        {edged} 
+        {
+            {rounds} {6}
+        }
+        {last} {20807}
+    }
+    {ned flanders (very good)} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {leaks} {3}
+            {rounds} {160}
+        }
+    }
+    {nemesis kneels here, counting softly to herself} 
+    {
+        {blunt} 
+        {
+            {rounds} {1}
+        }
+        {last} {20813}
+    }
+    {neptune is sitting on his throne} 
+    {
+        {blunt} 
+        {
+            {rounds} {1}
+        }
+        {last} {20813}
+    }
+    {nicodemus the rat leader} 
+    {
+        {blunt} 
+        {
+            {rounds} {3}
+        }
+        {last} {20813}
+    }
+    {nine-headed fire hydra} 
+    {
+        {blunt} 
+        {
+            {rounds} {38}
+        }
+        {last} {20810}
+    }
+    {niobe is on her knees, weeping} 
+    {
+        {blunt} 
+        {
+            {rounds} {1}
+        }
+        {last} {20813}
+    }
+    {nougat} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {leaks} {2}
+            {rounds} {33}
+        }
+    }
+    {nyreem} 
+    {
+        {edged} 
+        {
+            {leaks} {3}
+            {rounds} {59}
+        }
+        {last} {20807}
+    }
+    {obsidian serpent} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {leaks} {11}
+            {rounds} {355}
+        }
+    }
+    {ophidian warrior} 
+    {
+        {blunt} 
+        {
+            {rounds} {24}
+        }
+        {last} {20810}
+    }
+    {ophidian worker} 
+    {
+        {blunt} 
+        {
+            {rounds} {22}
+        }
+        {last} {20810}
+    }
+    {orc archer} 
+    {
+        {edged} 
+        {
+            {rounds} {42}
+        }
+        {last} {20807}
+    }
+    {orc blood guard} 
+    {
+        {edged} 
+        {
+            {rounds} {65}
+        }
+        {last} {20807}
+    }
+    {orc bodyguard} 
+    {
+        {blunt} 
+        {
+            {rounds} {1}
+        }
+        {last} {20813}
+    }
+    {orc centurion} 
+    {
+        {edged} 
+        {
+            {leaks} {1}
+            {rounds} {61}
+        }
+        {last} {20807}
+    }
+    {orc champion} 
+    {
+        {edged} 
+        {
+            {rounds} {72}
+        }
+        {last} {20807}
+    }
+    {orc commander} 
+    {
+        {blunt} 
+        {
+            {rounds} {1}
+        }
+        {last} {20813}
+    }
+    {orc enforcer} 
+    {
+        {edged} 
+        {
+            {leaks} {1}
+            {rounds} {28}
+        }
+        {last} {20807}
+    }
+    {orc general} 
+    {
+        {edged} 
+        {
+            {leaks} {1}
+            {rounds} {97}
+        }
+        {last} {20807}
+    }
+    {orc grunt} 
+    {
+        {edged} 
+        {
+            {rounds} {47}
+        }
+        {last} {20807}
+    }
+    {orc high warlord} 
+    {
+        {edged} 
+        {
+            {leaks} {1}
+            {rounds} {102}
+        }
+        {last} {20807}
+    }
+    {orc legionnaire} 
+    {
+        {edged} 
+        {
+            {rounds} {92}
+        }
+        {last} {20807}
+    }
+    {orc lieutenant} 
+    {
+        {edged} 
+        {
+            {rounds} {117}
+        }
+        {last} {20807}
+    }
+    {orc scout} 
+    {
+        {edged} 
+        {
+            {rounds} {65}
+        }
+        {last} {20807}
+    }
+    {orc sergeant} 
+    {
+        {edged} 
+        {
+            {leaks} {2}
+            {rounds} {73}
+        }
+        {last} {20807}
+    }
+    {orc shaman} 
+    {
+        {edged} 
+        {
+            {rounds} {50}
+        }
+        {last} {20807}
+    }
+    {orc soldier} 
+    {
+        {blunt} 
+        {
+            {rounds} {5}
+        }
+        {last} {20813}
+    }
+    {orc stone guard} 
+    {
+        {edged} 
+        {
+            {leaks} {1}
+            {rounds} {75}
+        }
+        {last} {20807}
+    }
+    {orc warlock} 
+    {
+        {edged} 
+        {
+            {rounds} {109}
+        }
+        {last} {20807}
+    }
+    {orc warlord} 
+    {
+        {edged} 
+        {
+            {rounds} {116}
+        }
+        {last} {20807}
+    }
+    {oreo} 
+    {
+        {edged} 
+        {
+            {rounds} {35}
+        }
+        {last} {20810}
+    }
+    {orus \x7bstrong\x7d} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {leaks} {3}
+            {rounds} {29}
+        }
+    }
+    {pandora stands here, eyeing a box curiously} 
+    {
+        {blunt} 
+        {
+            {rounds} {1}
+        }
+        {last} {20813}
+    }
+    {peg a teenage gnome} 
+    {
+        {blunt} 
+        {
+            {rounds} {1}
+        }
+        {last} {20813}
+    }
+    {penelope is here, selling some weavings} 
+    {
+        {blunt} 
+        {
+            {rounds} {1}
+        }
+        {last} {20813}
+    }
+    {peor \x7bblood-soaked\x7d} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {rounds} {29}
+        }
+    }
+    {pollux is practicing boxing on his twin} 
+    {
+        {blunt} 
+        {
+            {rounds} {2}
+        }
+        {last} {20813}
+    }
+    {poritha zican the mystical (glowing)} 
+    {
+        {last} {20811}
+        {none} 
+        {
+            {leaks} {72}
+            {rounds} {166}
+        }
+    }
+}
+
+#CLASS {badger_mfocus_slice} CLOSE

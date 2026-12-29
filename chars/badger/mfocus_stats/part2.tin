@@ -2,445 +2,467 @@
 
 #VARIABLE {mfl_slice}
 {
-    {a medium blue lego bird} 
+    {a giant radioactive blob} 
     {
         {blunt} 
         {
-            {rounds} {3}
+            {rounds} {27}
         }
-        {last} {20809}
+        {last} {20810}
     }
-    {a mugger} 
+    {a gigantic cartoon roach} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {leaks} {3}
+            {rounds} {30}
+        }
+    }
+    {a gigantic electric bumblebee (buzzing)} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {rounds} {41}
+        }
+    }
+    {a gigantic walking christmas gift} 
     {
         {blunt} 
         {
-            {leaks} {1}
-            {rounds} {159}
+            {rounds} {975}
         }
-        {edged} 
-        {
-            {rounds} {49}
-        }
-        {last} {20809}
-        {none} 
-        {
-            {rounds} {93}
-        }
+        {last} {20810}
     }
-    {a music note} 
+    {a gorgon stands here, hissing at you} 
     {
         {blunt} 
-        {
-            {rounds} {4}
-        }
-        {last} {20809}
-    }
-    {a mutated creature (flaming)} 
-    {
-        {last} {20809}
-        {none} 
-        {
-            {rounds} {3}
-        }
-    }
-    {a mutated creature (ice cold)} 
-    {
-        {last} {20809}
-        {none} 
         {
             {rounds} {2}
         }
+        {last} {20813}
     }
-    {a nasty alien} 
+    {a groma} 
+    {
+        {last} {20811}
+        {none} 
+        {
+            {leaks} {88}
+            {rounds} {203}
+        }
+    }
+    {a half-naked actress} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {leaks} {2}
+            {rounds} {22}
+        }
+    }
+    {a harpy flutters about, glaring at you} 
+    {
+        {blunt} 
+        {
+            {rounds} {7}
+        }
+        {last} {20813}
+    }
+    {a hatchet man} 
+    {
+        {blunt} 
+        {
+            {rounds} {2}
+        }
+        {last} {20813}
+    }
+    {a hellhound \x7bhellfire\x7d} 
+    {
+        {blunt} 
+        {
+            {fail} {1}
+            {leaks} {4}
+            {rounds} {14}
+        }
+        {last} {20810}
+        {none} 
+        {
+            {leaks} {4}
+            {rounds} {68}
+        }
+    }
+    {a hideous alien} 
+    {
+        {blunt} 
+        {
+            {fail} {1}
+            {leaks} {4}
+            {rounds} {4}
+        }
+        {last} {20809}
+        {none} 
+        {
+            {leaks} {5}
+            {rounds} {20}
+        }
+    }
+    {a hill giant guard} 
+    {
+        {blunt} 
+        {
+            {rounds} {9}
+        }
+        {last} {20811}
+        {none} 
+        {
+            {leaks} {12}
+            {rounds} {40}
+        }
+    }
+    {a hill giant guard (elite)} 
+    {
+        {last} {20811}
+        {none} 
+        {
+            {leaks} {140}
+            {rounds} {238}
+        }
+    }
+    {a huge deep one} 
+    {
+        {blunt} 
+        {
+            {rounds} {42}
+        }
+        {last} {20810}
+    }
+    {a huge griffin regards you carefully} 
+    {
+        {blunt} 
+        {
+            {rounds} {2}
+        }
+        {last} {20813}
+    }
+    {a hulking megatech security enforcer} 
+    {
+        {blunt} 
+        {
+            {rounds} {126}
+        }
+        {last} {20810}
+    }
+    {a hungry-looking vulture} 
     {
         {blunt} 
         {
             {rounds} {1}
         }
-        {last} {20809}
+        {last} {20813}
         {none} 
         {
-            {leaks} {2}
-            {rounds} {8}
+            {rounds} {14}
         }
     }
-    {a nervous, twitchy gang-member} 
+    {a jacked transistor} 
     {
         {blunt} 
         {
-            {rounds} {2}
+            {rounds} {178}
         }
-        {last} {20808}
+        {last} {20811}
     }
-    {a nightmare} 
+    {a kobold} 
+    {
+        {blunt} 
+        {
+            {rounds} {30}
+        }
+        {last} {20807}
+    }
+    {a kresh} 
     {
         {blunt} 
         {
             {rounds} {6}
         }
-        {last} {20808}
+        {last} {20810}
+        {none} 
+        {
+            {rounds} {27}
+        }
     }
-    {a nightmare of badger} 
+    {a kresh pack leader} 
+    {
+        {blunt} 
+        {
+            {rounds} {6}
+        }
+        {last} {20810}
+        {none} 
+        {
+            {rounds} {15}
+        }
+    }
+    {a lady in a hurry to find her seat} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {rounds} {20}
+        }
+    }
+    {a large attack hound} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {leaks} {1}
+            {rounds} {21}
+        }
+    }
+    {a large ball of fuzz} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {rounds} {32}
+        }
+    }
+    {a large bugbear} 
+    {
+        {blunt} 
+        {
+            {rounds} {3}
+        }
+        {last} {20813}
+    }
+    {a large gator} 
+    {
+        {last} {20811}
+        {none} 
+        {
+            {leaks} {39}
+            {rounds} {135}
+        }
+    }
+    {a large megatech security enforcer} 
+    {
+        {blunt} 
+        {
+            {rounds} {102}
+        }
+        {last} {20810}
+    }
+    {a large mole} 
+    {
+        {blunt} 
+        {
+            {rounds} {2}
+        }
+        {last} {20813}
+    }
+    {a large rat} 
+    {
+        {edged} 
+        {
+            {rounds} {45}
+        }
+        {last} {20810}
+        {none} 
+        {
+            {rounds} {3}
+        }
+    }
+    {a large rimalkin} 
+    {
+        {edged} 
+        {
+            {leaks} {14}
+            {rounds} {199}
+        }
+        {last} {20810}
+    }
+    {a large walking christmas gift} 
+    {
+        {blunt} 
+        {
+            {rounds} {130}
+        }
+        {last} {20810}
+    }
+    {a large wandering minotaur} 
+    {
+        {last} {20809}
+        {none} 
+        {
+            {leaks} {2}
+            {rounds} {35}
+        }
+    }
+    {a leago} 
+    {
+        {blunt} 
+        {
+            {fail} {1}
+            {leaks} {5}
+            {rounds} {5}
+        }
+        {last} {20811}
+        {none} 
+        {
+            {leaks} {180}
+            {rounds} {398}
+        }
+    }
+    {a leeva} 
+    {
+        {last} {20811}
+        {none} 
+        {
+            {leaks} {81}
+            {rounds} {193}
+        }
+    }
+    {a lord stands over a cart, admiring some trinkets} 
+    {
+        {blunt} 
+        {
+            {rounds} {1}
+        }
+        {last} {20813}
+    }
+    {a lost spirit} 
+    {
+        {blunt} 
+        {
+            {rounds} {2}
+        }
+        {last} {20813}
+    }
+    {a loyal hound (undead)} 
+    {
+        {last} {20811}
+        {none} 
+        {
+            {leaks} {28}
+            {rounds} {64}
+        }
+    }
+    {a marsh goblin} 
+    {
+        {blunt} 
+        {
+            {rounds} {5}
+        }
+        {last} {20813}
+    }
+    {a massive anyphaenid sac spider} 
+    {
+        {last} {20811}
+        {none} 
+        {
+            {rounds} {27}
+        }
+    }
+    {a massive generator} 
+    {
+        {last} {20811}
+        {none} 
+        {
+            {leaks} {22}
+            {rounds} {81}
+        }
+    }
+    {a master easter bunny} 
+    {
+        {blunt} 
+        {
+            {rounds} {3}
+        }
+        {last} {20813}
+    }
+    {a medium kresh pack} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {rounds} {28}
+        }
+    }
+    {a medium opal dragon} 
     {
         {blunt} 
         {
             {rounds} {5}
         }
         {last} {20809}
-    }
-    {a priest} 
-    {
-        {edged} 
+        {none} 
         {
-            {rounds} {4}
-        }
-        {last} {20809}
-    }
-    {a purple fish} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {a quietly confident combat veteran} 
-    {
-        {blunt} 
-        {
-            {rounds} {2}
-        }
-        {last} {20808}
-    }
-    {a radioactive blob} 
-    {
-        {blunt} 
-        {
+            {leaks} {1}
             {rounds} {15}
         }
-        {last} {20808}
     }
-    {a rat} 
+    {a megatech security enforcer} 
     {
         {blunt} 
         {
-            {rounds} {2}
+            {rounds} {326}
         }
-        {last} {20809}
+        {last} {20810}
     }
-    {a redactor} 
+    {a megatech security enforcer sergeant} 
     {
         {blunt} 
         {
-            {rounds} {3}
+            {rounds} {95}
         }
-        {last} {20808}
+        {last} {20810}
     }
-    {a repoogre} 
-    {
-        {edged} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {a rotting corpse} 
-    {
-        {edged} 
-        {
-            {rounds} {2}
-        }
-        {last} {20808}
-    }
-    {a rube} 
-    {
-        {edged} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {a sage looking faerie} 
-    {
-        {blunt} 
-        {
-            {rounds} {2}
-        }
-        {last} {20808}
-    }
-    {a sailor} 
-    {
-        {blunt} 
-        {
-            {rounds} {3}
-        }
-        {last} {20809}
-    }
-    {a saint} 
+    {a merchant stands here, eager to sell you something} 
     {
         {blunt} 
         {
             {rounds} {1}
         }
-        {last} {20809}
+        {last} {20813}
     }
-    {a scared survivor} 
+    {a microtech guard} 
     {
-        {blunt} 
-        {
-            {rounds} {2}
-        }
-        {last} {20808}
-    }
-    {a serra angel} 
-    {
-        {blunt} 
-        {
-            {rounds} {3}
-        }
-        {last} {20808}
-    }
-    {a servant} 
-    {
-        {edged} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {a sinewy dracoform with scales of snowy white} 
-    {
-        {edged} 
-        {
-            {rounds} {2}
-        }
-        {last} {20808}
-    }
-    {a small skeleton} 
-    {
-        {edged} 
-        {
-            {rounds} {3}
-        }
-        {last} {20808}
-    }
-    {a smiling customs agent} 
-    {
-        {blunt} 
-        {
-            {rounds} {2}
-        }
-        {last} {20808}
-    }
-    {a solemn looking sprite} 
-    {
-        {blunt} 
-        {
-            {rounds} {3}
-        }
-        {last} {20808}
-    }
-    {a space marine} 
-    {
-        {blunt} 
-        {
-            {rounds} {22}
-        }
-        {last} {20808}
-    }
-    {a statue of a dwarf} 
-    {
-        {edged} 
-        {
-            {rounds} {3}
-        }
-        {last} {20808}
-    }
-    {a steroid pumped goon} 
-    {
-        {blunt} 
-        {
-            {rounds} {2}
-        }
-        {last} {20808}
-    }
-    {a strong zombie} 
-    {
-        {blunt} 
-        {
-            {rounds} {2}
-        }
-        {last} {20809}
-    }
-    {a student} 
-    {
-        {edged} 
-        {
-            {rounds} {3}
-        }
-        {last} {20809}
-    }
-    {a subway pickpocket} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {a tapan native} 
-    {
-        {blunt} 
-        {
-            {fail} {1}
-            {leaks} {1}
-            {rounds} {1}
-        }
-        {last} {20809}
+        {last} {20813}
         {none} 
         {
-            {rounds} {2}
-        }
-    }
-    {a taxman} 
-    {
-        {edged} 
-        {
             {rounds} {1}
         }
-        {last} {20809}
     }
-    {a taxpayer} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {edged} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {a temple guard that looks like it would kill you} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {a th'kazank} 
-    {
-        {last} {20809}
-        {none} 
-        {
-            {rounds} {3}
-        }
-    }
-    {a thief} 
-    {
-        {blunt} 
-        {
-            {rounds} {8}
-        }
-        {last} {20809}
-    }
-    {a thin zombie} 
-    {
-        {blunt} 
-        {
-            {rounds} {3}
-        }
-        {last} {20809}
-    }
-    {a thornless rose} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {a tired looking man} 
+    {a mill spider} 
     {
         {blunt} 
         {
             {rounds} {2}
         }
-        {last} {20808}
+        {last} {20813}
     }
-    {a vampire} 
+    {a mistwraith} 
     {
         {blunt} 
         {
-            {rounds} {58}
+            {rounds} {19}
         }
         {edged} 
         {
-            {rounds} {76}
-        }
-        {last} {20808}
-        {none} 
-        {
-            {leaks} {3}
             {rounds} {12}
         }
+        {last} {20813}
     }
-    {a vampire soldier} 
-    {
-        {edged} 
-        {
-            {rounds} {15}
-        }
-        {last} {20808}
-    }
-    {a very evil alien} 
-    {
-        {last} {20809}
-        {none} 
-        {
-            {leaks} {1}
-            {rounds} {9}
-        }
-    }
-    {a vicious alien} 
-    {
-        {last} {20809}
-        {none} 
-        {
-            {leaks} {3}
-            {rounds} {8}
-        }
-    }
-    {a vile alien} 
-    {
-        {last} {20809}
-        {none} 
-        {
-            {leaks} {7}
-            {rounds} {16}
-        }
-    }
-    {a volkswagon emperor} 
+    {a motorized scout} 
     {
         {blunt} 
         {
-            {rounds} {1}
+            {rounds} {49}
         }
-        {last} {20809}
-    }
-    {a wandering vampire} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {edged} 
-        {
-            {rounds} {4}
-        }
-        {last} {20808}
+        {last} {20810}
     }
 }
 

@@ -2,421 +2,506 @@
 
 #VARIABLE {mfl_slice}
 {
-    {scrambling mound} 
-    {
-        {last} {20809}
-        {none} 
-        {
-            {rounds} {2}
-        }
-    }
-    {shakkamar the pit lord} 
-    {
-        {blunt} 
-        {
-            {rounds} {2}
-        }
-        {last} {20809}
-    }
-    {siberian tiger} 
-    {
-        {blunt} 
-        {
-            {rounds} {2}
-        }
-        {last} {20808}
-    }
-    {silver tree} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {simon kendrick} 
-    {
-        {blunt} 
-        {
-            {rounds} {2}
-        }
-        {last} {20809}
-    }
-    {skyler carter} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {snake demon} 
-    {
-        {last} {20809}
-        {none} 
-        {
-            {rounds} {1}
-        }
-    }
-    {snowcat} 
-    {
-        {blunt} 
-        {
-            {rounds} {2}
-        }
-        {last} {20809}
-    }
-    {stirge} 
-    {
-        {last} {20808}
-        {none} 
-        {
-            {rounds} {2}
-        }
-    }
-    {storm giant guard} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {strike guard} 
+    {elf warden} 
     {
         {edged} 
         {
-            {rounds} {4}
+            {rounds} {25}
         }
-        {last} {20809}
+        {last} {20807}
     }
-    {strike team battle master} 
+    {elizye, primordial centipede of thunder} 
     {
-        {edged} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {teasel} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {the ancient} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20808}
+        {last} {20801}
         {none} 
         {
-            {rounds} {2}
+            {rounds} {55}
         }
     }
-    {the brain} 
+    {ethebren, the dark wizard} 
     {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {the choir conductor} 
-    {
-        {blunt} 
-        {
-            {rounds} {2}
-        }
-        {last} {20809}
-    }
-    {the fourth guy} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {the ghost of jebediah springfield (arisen)} 
-    {
-        {last} {20808}
+        {last} {20801}
         {none} 
         {
-            {rounds} {2}
+            {rounds} {46}
         }
     }
-    {the ghostly outline of a mage} 
+    {faerie lizard} 
     {
         {blunt} 
         {
-            {rounds} {2}
-        }
-        {last} {20809}
-    }
-    {the ghoul battle master} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
+            {rounds} {27}
         }
         {edged} 
         {
-            {rounds} {3}
+            {rounds} {66}
         }
-        {last} {20808}
-    }
-    {the hand of justice} 
-    {
-        {blunt} 
-        {
-            {rounds} {2}
-        }
-        {last} {20808}
-    }
-    {the heart} 
-    {
-        {blunt} 
-        {
-            {rounds} {2}
-        }
-        {last} {20809}
-    }
-    {the holy spirit} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {the kidneys} 
-    {
-        {blunt} 
-        {
-            {rounds} {2}
-        }
-        {last} {20809}
-    }
-    {the large intestines} 
-    {
-        {blunt} 
-        {
-            {rounds} {2}
-        }
-        {last} {20809}
-    }
-    {the leader of the talons} 
-    {
-        {blunt} 
-        {
-            {rounds} {2}
-        }
-        {last} {20808}
-    }
-    {the leader of the tapan natives} 
-    {
-        {last} {20809}
+        {last} {20810}
         {none} 
         {
-            {rounds} {1}
+            {rounds} {31}
         }
     }
-    {the lungs} 
+    {fallout boy} 
     {
-        {blunt} 
-        {
-            {rounds} {2}
-        }
-        {last} {20809}
-    }
-    {the phantom of the opera} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20808}
-    }
-    {the powerful sorceress} 
-    {
-        {edged} 
-        {
-            {rounds} {3}
-        }
-        {last} {20808}
-    }
-    {the stomach} 
-    {
-        {blunt} 
-        {
-            {rounds} {2}
-        }
-        {last} {20809}
-    }
-    {the tofurky of death} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20808}
-    }
-    {the vicomte de chagny} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20808}
-    }
-    {tilasmana the drow elf sorceress} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20808}
-    }
-    {tofu storm trooper} 
-    {
-        {blunt} 
-        {
-            {rounds} {3}
-        }
-        {last} {20808}
-    }
-    {tofudebeest} 
-    {
-        {blunt} 
-        {
-            {rounds} {3}
-        }
-        {last} {20808}
-    }
-    {trahnon the drow elf wizard} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20808}
-    }
-    {trent's personal guard} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20808}
-    }
-    {trigger crump} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {troll} 
-    {
-        {blunt} 
-        {
-            {rounds} {7}
-        }
-        {last} {20808}
-    }
-    {unused egg (peewee)} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {unused egg (small)} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {uumul erg of fire (burning)} 
-    {
-        {last} {20809}
+        {last} {20810}
         {none} 
         {
-            {rounds} {7}
+            {leaks} {2}
+            {rounds} {43}
         }
     }
-    {vagramon the drow elf ranger} 
+    {female orc} 
+    {
+        {blunt} 
+        {
+            {rounds} {5}
+        }
+        {last} {20813}
+    }
+    {fire elemental} 
+    {
+        {blunt} 
+        {
+            {rounds} {9}
+        }
+        {last} {20811}
+        {none} 
+        {
+            {rounds} {15}
+        }
+    }
+    {first half the teenage gnome} 
     {
         {blunt} 
         {
             {rounds} {1}
         }
-        {last} {20808}
+        {last} {20813}
     }
-    {very enthusiastic patriot} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {vincent vega} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {vulca tree} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20808}
-    }
-    {water tree} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {wayhaven city guard} 
+    {five-headed fire hydra} 
     {
         {blunt} 
         {
             {rounds} {21}
         }
-        {edged} 
-        {
-            {rounds} {11}
-        }
-        {last} {20809}
+        {last} {20810}
     }
-    {wayhaven city guard sergeant} 
+    {flesh golem} 
+    {
+        {last} {20811}
+        {none} 
+        {
+            {leaks} {2}
+            {rounds} {19}
+        }
+    }
+    {flying praying mantis (interdimensional)} 
+    {
+        {last} {20811}
+        {none} 
+        {
+            {leaks} {1}
+            {rounds} {20}
+        }
+    }
+    {fritz the professional bodyguard} 
     {
         {blunt} 
         {
-            {rounds} {4}
+            {rounds} {1}
+        }
+        {last} {20813}
+    }
+    {froyo} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {leaks} {1}
+            {rounds} {32}
+        }
+    }
+    {funk on the move} 
+    {
+        {blunt} 
+        {
+            {rounds} {21}
+        }
+        {last} {20810}
+    }
+    {fwiffo, a metal slime} 
+    {
+        {blunt} 
+        {
+            {rounds} {2}
+        }
+        {last} {20813}
+    }
+    {galga} 
+    {
+        {last} {20811}
+        {none} 
+        {
+            {leaks} {14}
+            {rounds} {43}
+        }
+    }
+    {gargoyle sentinel} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {rounds} {41}
+        }
+    }
+    {gate guard} 
+    {
+        {blunt} 
+        {
+            {rounds} {5}
+        }
+        {last} {20813}
+    }
+    {giant horned demon} 
+    {
+        {blunt} 
+        {
+            {rounds} {23}
+        }
+        {last} {20810}
+    }
+    {giant praying mantis (interdimensional)} 
+    {
+        {blunt} 
+        {
+            {fail} {1}
+            {leaks} {3}
+            {rounds} {17}
+        }
+        {last} {20811}
+        {none} 
+        {
+            {leaks} {3}
+            {rounds} {5}
+        }
+    }
+    {giant stone warrior} 
+    {
+        {blunt} 
+        {
+            {rounds} {25}
+        }
+        {last} {20810}
+    }
+    {giant wasp} 
+    {
+        {blunt} 
+        {
+            {rounds} {12}
         }
         {edged} 
         {
             {rounds} {1}
         }
-        {last} {20809}
+        {last} {20813}
+    }
+    {gigantic guacamole} 
+    {
+        {last} {20807}
+        {none} 
+        {
+            {rounds} {28}
+        }
+    }
+    {gingerbread} 
+    {
+        {blunt} 
+        {
+            {fail} {1}
+            {leaks} {5}
+            {rounds} {10}
+        }
+        {last} {20810}
+        {none} 
+        {
+            {leaks} {2}
+            {rounds} {20}
+        }
+    }
+    {glass golem} 
+    {
+        {last} {20811}
+        {none} 
+        {
+            {leaks} {1}
+            {rounds} {30}
+        }
+    }
+    {gnome security guard} 
+    {
+        {blunt} 
+        {
+            {rounds} {2}
+        }
+        {last} {20813}
+    }
+    {gold chinese dragon} 
+    {
+        {last} {20811}
+        {none} 
+        {
+            {leaks} {31}
+            {rounds} {113}
+        }
+    }
+    {golden phoenix} 
+    {
+        {blunt} 
+        {
+            {fail} {1}
+            {leaks} {4}
+            {rounds} {5}
+        }
+        {last} {20811}
+        {none} 
+        {
+            {leaks} {55}
+            {rounds} {203}
+        }
+    }
+    {graktah, orc chief} 
+    {
+        {blunt} 
+        {
+            {rounds} {3}
+        }
+        {last} {20813}
+    }
+    {grated cheese} 
+    {
+        {last} {20807}
+        {none} 
+        {
+            {leaks} {1}
+            {rounds} {45}
+        }
+    }
+    {green chinese dragon} 
+    {
+        {last} {20811}
+        {none} 
+        {
+            {leaks} {64}
+            {rounds} {235}
+        }
+    }
+    {grey earth elemental} 
+    {
+        {blunt} 
+        {
+            {rounds} {34}
+        }
+        {last} {20810}
+        {none} 
+        {
+            {rounds} {1}
+        }
+    }
+    {grimy beast} 
+    {
+        {blunt} 
+        {
+            {rounds} {103}
+        }
+        {edged} 
+        {
+            {rounds} {11}
+        }
+        {last} {20801}
+        {none} 
+        {
+            {leaks} {1}
+            {rounds} {2135}
+        }
+    }
+    {groundskeeper willie} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {leaks} {1}
+            {rounds} {20}
+        }
+    }
+    {guardian of hathor} 
+    {
+        {blunt} 
+        {
+            {rounds} {8}
+        }
+        {edged} 
+        {
+            {rounds} {63}
+        }
+        {last} {20801}
+        {none} 
+        {
+            {leaks} {1}
+            {rounds} {492}
+        }
+    }
+    {guardian of horus} 
+    {
+        {blunt} 
+        {
+            {rounds} {8}
+        }
+        {edged} 
+        {
+            {rounds} {62}
+        }
+        {last} {20801}
+        {none} 
+        {
+            {leaks} {0}
+            {rounds} {488}
+        }
+    }
+    {guardian of osiris} 
+    {
+        {blunt} 
+        {
+            {rounds} {8}
+        }
+        {edged} 
+        {
+            {rounds} {63}
+        }
+        {last} {20801}
+        {none} 
+        {
+            {leaks} {2}
+            {rounds} {474}
+        }
+    }
+    {guardian of sekhmet} 
+    {
+        {blunt} 
+        {
+            {rounds} {8}
+        }
+        {edged} 
+        {
+            {rounds} {63}
+        }
+        {last} {20801}
+        {none} 
+        {
+            {leaks} {0}
+            {rounds} {489}
+        }
+    }
+    {guyahi, the banshee queen} 
+    {
+        {last} {20811}
+        {none} 
+        {
+            {rounds} {27}
+        }
+    }
+    {guyahi, the banshee queen (fluctuating)} 
+    {
+        {last} {20811}
+        {none} 
+        {
+            {rounds} {30}
+        }
+    }
+    {guyahi, the banshee queen (wraith-like)} 
+    {
+        {last} {20811}
+        {none} 
+        {
+            {leaks} {25}
+            {rounds} {25}
+        }
+    }
+    {hades sits on a tree stump, watching over the river styx} 
+    {
+        {blunt} 
+        {
+            {rounds} {1}
+        }
+        {last} {20813}
+    }
+    {hades' condor} 
+    {
+        {blunt} 
+        {
+            {rounds} {1}
+        }
+        {last} {20813}
+    }
+    {hainthinnang} 
+    {
+        {edged} 
+        {
+            {leaks} {14}
+            {rounds} {188}
+        }
+        {last} {20807}
+    }
+    {headless} 
+    {
+        {blunt} 
+        {
+            {rounds} {2}
+        }
+        {last} {20813}
+    }
+    {hebe is here, holding the golden cup} 
+    {
+        {blunt} 
+        {
+            {rounds} {2}
+        }
+        {last} {20813}
+    }
+    {hercules is here, sharpening his sword} 
+    {
+        {blunt} 
+        {
+            {rounds} {2}
+        }
+        {last} {20813}
+    }
+    {hlessinen} 
+    {
+        {edged} 
+        {
+            {leaks} {7}
+            {rounds} {146}
+        }
+        {last} {20807}
+    }
+    {homer is confessing his sins (sinfully delicious)} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {leaks} {1}
+            {rounds} {22}
+        }
+    }
+    {homer is here for some reason} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {leaks} {1}
+            {rounds} {20}
+        }
     }
 }
 

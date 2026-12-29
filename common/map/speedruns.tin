@@ -375,6 +375,7 @@
 .add_speedrun {xanthswamp} {area} {19540} {Xanth Swamp};
 .add_speedrun {zipposhowcase} {area} {34867} {Zippo Showcase};
 .add_speedrun {bodymansion} {area} {4153} {Body Mansion};
+.add_speedrun {cafeleo} {area} {20119} {Cafe Leo};
 .add_speedrun {carinasobservatory} {area} {199} {Carina's Observatory};
 .add_speedrun {chaosmall} {area} {16696} {Chaos Mall};
 .add_speedrun {crydee} {area} {6528} {Crydee};
@@ -382,8 +383,14 @@
 .add_speedrun {hellpit} {area} {29858} {Hellpit};
 .add_speedrun {houseoftrix} {area} {52970} {House of Trix};
 .add_speedrun {mysticforest} {area} {19676} {Mystic Forest};
+.add_speedrun {alignpool} {area} {19688} {Mystic Forest: swim in the pool, then kill a good mob (deer), to turn your alignment neutral};
+.add_speedrun {ashridgeacres} {area} {22486} {Ashridge Acres};
+.add_speedrun {chaoticforest} {area} {42095} {Chaotic Forest};
+.add_speedrun {erratioforest} {area} {34133} {Erratio Forest};
+.add_speedrun {greenhouse} {area} {22315} {Greenhouse};
 .add_speedrun {panda1} {area} {29851} {Pandaemonium};
 .add_speedrun {teenagemutantturtles} {area} {24377} {Teenage Mutant Turtles};
+.add_speedrun {princessbride} {area} {23698} {The Princess Bride: the farmhouse, where the story starts};
 .add_speedrun {theprincessbride} {area} {23610} {The Princess Bride};
 .add_speedrun {thezodiac} {area} {29557} {The Zodiac};
 
@@ -414,11 +421,11 @@
 .add_speedrun {longshadow} {area} {9019} {Longshadow Battlegrounds};
 .add_speedrun {verbeeg} {area} {1789} {Realm of the Verbeeg};
 .add_speedrun {ferry} {misc} {7354} {Wayhaven Ferry};
-.add_speedrun {ud1} {area} {4953} {Underdark: Maze Lvl 1 - Drow};
-.add_speedrun {ud2} {area} {5017} {Underdark: Maze Lvl 2 - Troll};
-.add_speedrun {ud3} {area} {5072} {Underdark: Maze Lvl 3 - Hell Hound};
-.add_speedrun {ud4} {area} {5135} {Underdark: Maze Lvl 4 - Guards};
-.add_speedrun {ud_freezer} {mob} {5146} {Underdark: Death Demon (Death's Freezer)};
+.add_speedrun {ud1} {area} {4953} {Underdark: stairs down to Maze Level 1 (drow)};
+.add_speedrun {ud2} {area} {5017} {Underdark: stairs down to Maze Level 2 (troll)};
+.add_speedrun {ud3} {area} {5072} {Underdark: stairs down to Maze Level 3 (hell hound)};
+.add_speedrun {ud4} {area} {5135} {Underdark: stairs down from the Drow Palace (guards)};
+.add_speedrun {ud_freezer} {mob} {5145} {Underdark: north of the Death Demon (Death's Freezer)};
 .add_speedrun {eforest} {misc} {4297} {Wayhaven: East Forest Portal};
 .add_speedrun {desert} {misc} {14080} {Wayhaven: Desert Portal};
 .add_speedrun {wforest} {misc} {1646} {Wayhaven: West Forest portal};
@@ -522,6 +529,8 @@
 .add_speedrun {wsea_alister} {misc} {5850} {Westersea: Alister Dawnstrider};
 .add_speedrun {wsea_cubes} {area} {6176} {Westersea (Chasm): Cubes & Jellies};
 .add_speedrun {wsea_library} {misc} {20700} {Westersea: Library};
+.add_speedrun {wayhavenlibrary} {misc} {15584} {Wayhaven: Aramathean Library, main desk};
+.add_speedrun {casarialibrary} {misc} {25590} {Casaria: Library of Minassian};
 .add_speedrun {wsea_alchemy} {misc} {48494} {Westersea: Alchemy Lab};
 .add_speedrun {wsea_barrier} {misc} {6200} {Westersea: Sewer Barrier};
 .add_speedrun {wsea_mayne} {misc} {5805} {Westersea: Captain Mayne};
@@ -573,6 +582,7 @@
 .add_speedrun {zosi} {misc} {36395} {Zosimus Cow};
 .add_speedrun {rimalkins} {area} {1601} {Rimalkins 2.0};
 .add_speedrun {beloch} {mob} {4880} {Underdark: Beloch (Finger Potion)};
+.add_speedrun {titans} {mob} {4895} {Underdark: Deep Mountain Arena 2 (type challenge to bring out a titan)};
 .add_speedrun {udark1} {area} {4853} {Underdark: guards 1};
 .add_speedrun {udark2} {area} {4856} {Underdark: guards 2};
 .add_speedrun {udark3} {area} {4866} {Underdark: guards 3};
@@ -628,6 +638,7 @@
 .add_speedrun {carnelianslair} {area} {14024} {Carnelian's Lair};
 .add_speedrun {casaria} {area} {25584} {Casaria};
 .add_speedrun {catapult} {area} {8487} {Catapult};
+.add_speedrun {cathedral} {area} {37417} {The Cathedral};
 .add_speedrun {cave} {area} {8043} {Cave};
 .add_speedrun {cavehideout} {area} {36359} {Cave Hideout};
 .add_speedrun {cavemaw} {area} {20147} {Cavemaw};
@@ -693,6 +704,8 @@
 .add_speedrun {harpyforest} {area} {10402} {Harpy Forest};
 .add_speedrun {hauntedmanor} {area} {20150} {Haunted Manor};
 .add_speedrun {heaven_in} {area} {21185} {Heaven};
+#NOP -- Named after what you go there for, the ferry on the way to taramin needs it.;
+.add_speedrun {deathshroud} {mob} {34322} {Heaven: Adam has the Death Shroud, worn for the Hell ferry to taramin};
 .add_speedrun {hobgoblincave} {area} {25755} {Hobgoblin Cave};
 .add_speedrun {hole} {area} {36143} {Hole};
 .add_speedrun {housesoftherich} {area} {3977} {Houses of the Rich};
@@ -703,6 +716,7 @@
 .add_speedrun {islandoftapan} {area} {38200} {Island of Tapan};
 .add_speedrun {isleofao} {area} {15463} {Isle of Ao};
 .add_speedrun {isleofbones} {area} {36629} {Isle of Bones};
+.add_speedrun {isleofequinity} {area} {15914} {Isle of Equinity};
 .add_speedrun {isleofvilanthia} {area} {36408} {Isle of Vilanthia};
 .add_speedrun {jaffaslair} {area} {23987} {Jaffa's Lair};
 .add_speedrun {javelinstower} {area} {25581} {Javelin's Tower};
@@ -741,7 +755,7 @@
 .add_speedrun {newaroviangraveyard} {area} {24460} {New Arovian Graveyard};
 .add_speedrun {nomadcamp} {area} {14111} {Nomad Camp};
 .add_speedrun {norgrithmanor} {area} {15490} {Norgrith Manor};
-.add_speedrun {orctunnel} {area} {30597} {Orc Tunnel};
+.add_speedrun {orctunnel} {area} {30577} {Orc Tunnel: Crack in the mine};
 .add_speedrun {owlbears} {area} {19931} {Owlbears};
 .add_speedrun {pegasusport} {area} {1752} {Pegasus Port};
 .add_speedrun {phantomship} {area} {25845} {Phantom Ship};
@@ -752,7 +766,7 @@
 .add_speedrun {richmansion} {area} {44553} {Rich Mansion};
 .add_speedrun {rilians} {area} {15580} {Rilian's Alchemy Academy};
 .add_speedrun {rimalkincave} {area} {1584} {Rimalkin Cave};
-.add_speedrun {rocsnest} {area} {25643} {Roc's Nest};
+.add_speedrun {rocnest} {area} {25643} {Roc Nest};
 .add_speedrun {rockyhill} {area} {4262} {Rocky Hill};
 .add_speedrun {dovaron} {area} {1748} {Ruined Dovaron School of Dark Magic};
 .add_speedrun {ryogipei} {area} {44577} {Ryogi-Pei};
@@ -781,12 +795,15 @@
 .add_speedrun {teeksisland} {area} {44699} {Teek's Island};
 .add_speedrun {templeofalythra} {area} {30397} {Temple of Alythra};
 .add_speedrun {templeofdrackonus} {area} {14048} {Temple of Drackonus};
+.add_speedrun {drackonus} {area} {1753} {Temple of Drackonus, the side with the blood pool};
+.add_speedrun {icefortress} {area} {26595} {Temple of Drackonus, the plain above the ice fortress, type ice to drop in to Prometheus};
 .add_speedrun {templeoflight} {area} {45581} {Temple of Light};
 .add_speedrun {templeofqiaohou} {area} {47314} {Temple of Qiao Hou};
 .add_speedrun {templeofrauthgar} {area} {15640} {Temple of Rauthgar};
 .add_speedrun {templeofthezombiegod} {area} {22080} {Temple of the Zombie God};
 .add_speedrun {barbarianplains} {area} {20202} {The Barbarian Plains};
-.add_speedrun {dragonrealms} {area} {46418} {The Dragon Realms};
+.add_speedrun {dragonrealms} {area} {6279} {The Dragon Realms};
+.add_speedrun {drowkingdom} {area} {4852} {The Drow Kingdom of fe dar Shad};
 .add_speedrun {graveyard} {area} {25637} {The Graveyard};
 .add_speedrun {greenlion} {area} {30458} {The Green Lion};
 .add_speedrun {holyshrineoftarmatin} {area} {30236} {The Holy Shrine of Tarmatin};
@@ -816,12 +833,14 @@
 .add_speedrun {vagosstronghold} {area} {30280} {Vago's Stronghold};
 .add_speedrun {valley} {area} {7842} {Valley};
 .add_speedrun {glaciers} {area} {24629} {Valley of Forests and Glaciers};
+.add_speedrun {geloescottage} {area} {36328} {Geloe's Cottage (finds the cottage on stilts on the roads of Fantasy)};
 .add_speedrun {wayhavenarena} {area} {4073} {Wayhaven Arena};
 .add_speedrun {zithel} {area} {694} {Zith-el (does the ritual by itself)};
 .add_speedrun {windrakermanor} {area} {24548} {Windraker Manor};
 .add_speedrun {winterwonderland} {area} {23968} {Winter Wonderland};
 .add_speedrun {witchcoven} {area} {14028} {Witch Coven};
 .add_speedrun {woodsmanshut} {area} {8048} {Woodsman's Hut};
+.add_speedrun {icygrave} {area} {49950} {Icy Grave (carry the journal from the Woodsman's Hut)};
 .add_speedrun {wormstalon} {area} {14042} {Worm's Talon Airship Docks};
 .add_speedrun {xaxis} {area} {15859} {Xaxis};
 .add_speedrun {alchemistshouse} {area} {36392} {Alchemist's House};
@@ -839,6 +858,10 @@
 .add_speedrun {etherealtower} {area} {20404} {Ethereal Tower};
 .add_speedrun {harfain} {area} {8038} {Harfain};
 .add_speedrun {hell_tensor} {area} {8967} {Hell (Tensor)};
+.add_speedrun {gargoylelair} {area} {24052} {Gargoyle Lair};
+.add_speedrun {hell_altar} {area} {50448} {Hell: Altar of the Elements};
+.add_speedrun {barrakith} {mob} {50731} {Hell: Barrakith on the 8th plane};
+.add_speedrun {taramin} {mob} {50773} {Hell: Taramin on the 9th plane (needs the Death Shroud, see deathshroud)};
 .add_speedrun {katin} {area} {7404} {Katin};
 .add_speedrun {murusfaralain20} {area} {30808} {Murus Faralain 2.0};
 .add_speedrun {neutraldragonrealms} {area} {6281} {Neutral Dragon Realms};
@@ -1015,6 +1038,7 @@
 .add_speedrun {watertower} {area} {440} {Water Tower};
 .add_speedrun {waxmuseum} {area} {2158} {Wax Museum};
 .add_speedrun {weatherstation} {area} {42974} {Weather Station};
+.add_speedrun {weatherground} {area} {561} {Weather Station, the part on the ground};
 .add_speedrun {x1s17stealthtank} {area} {32408} {X1S17 Stealth Tank};
 .add_speedrun {atlanta} {area} {1422} {Atlanta};
 .add_speedrun {firstchurch} {area} {16062} {First Church of Christ, Computer Science: the burnt-out church in Atlanta};
@@ -1132,6 +1156,7 @@
 .add_speedrun {deathtrap7} {deathtrap} {34417} {Death trap: Troll Bridge, the dive off the pylon (jump in river)};
 .add_speedrun {deathtrap8} {deathtrap} {23526} {Death trap: Balooga Falls, the river that carries you over the falls (wade in)};
 .add_speedrun {deathtrap9} {deathtrap} {46580} {Death trap: Drexler Nanolabs, the NanoDefense archway into the NanoAssembler control room. Its nanites kill anyone without the right identification, and the passkey a doctor drops is not it (archway)};
+.add_speedrun {deathtrap10} {deathtrap} {23788} {Death trap: The Princess Bride, the lightning sand in the Fire Swamps. Only the Platinum Ring of Sand Breathing from the chest of the Dread Pirate Roberts is said to save you, and there is nothing but an empty pit below (dive sand)};
 
 #NOP -------------------------- Shop Speedruns ----------------------------------;
 .add_speedrun {shop1} {shop} {16080} {Shop: Atlanta};

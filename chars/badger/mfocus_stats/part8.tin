@@ -2,93 +2,454 @@
 
 #VARIABLE {mfl_slice}
 {
-    {waylon smithers} 
+    {homer is still eating dinner from last night} 
     {
-        {last} {20808}
+        {last} {20810}
         {none} 
         {
-            {rounds} {2}
+            {leaks} {2}
+            {rounds} {23}
         }
     }
-    {white blood cell} 
+    {honeycomb} 
     {
-        {blunt} 
-        {
-            {rounds} {2}
-        }
-        {last} {20809}
-    }
-    {will graham} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20808}
-    }
-    {willothorn citizen} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20808}
-    }
-    {winston wolfe} 
-    {
-        {blunt} 
-        {
-            {rounds} {1}
-        }
-        {last} {20809}
-    }
-    {witch doctor} 
-    {
-        {last} {20809}
+        {last} {20810}
         {none} 
         {
-            {rounds} {1}
+            {leaks} {2}
+            {rounds} {32}
         }
     }
-    {wyk - the hobbled old necromancer} 
+    {huge fire elemental} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {rounds} {23}
+        }
+    }
+    {huge praying mantis (interdimensional)} 
     {
         {blunt} 
         {
-            {rounds} {10}
+            {rounds} {30}
         }
-        {last} {20809}
-    }
-    {xxixx erg of radiation (radioactive)} 
-    {
-        {last} {20809}
+        {last} {20811}
         {none} 
         {
-            {rounds} {7}
+            {leaks} {1}
+            {rounds} {42}
         }
     }
-    {yakuza thug} 
+    {ice cream sandwich} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {leaks} {3}
+            {rounds} {31}
+        }
+    }
+    {ilolye, primordial centipede of dust} 
+    {
+        {last} {20801}
+        {none} 
+        {
+            {rounds} {55}
+        }
+    }
+    {isis \x7bempowered\x7d} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {leaks} {2}
+            {rounds} {40}
+        }
+    }
+    {jacob the newly retrained c.r.a.p. cow} 
     {
         {edged} 
         {
-            {rounds} {2}
+            {rounds} {26}
         }
-        {last} {20808}
+        {last} {20810}
     }
-    {zed} 
+    {jade phoenix} 
+    {
+        {last} {20811}
+        {none} 
+        {
+            {leaks} {46}
+            {rounds} {163}
+        }
+    }
+    {jean la foote, the bare foot pirate} 
     {
         {blunt} 
         {
             {rounds} {1}
         }
+        {last} {20813}
+    }
+    {jeremy the crow} 
+    {
+        {blunt} 
+        {
+            {rounds} {1}
+        }
+        {last} {20813}
+    }
+    {jon the newly retrained c.r.a.p. cow} 
+    {
+        {edged} 
+        {
+            {rounds} {21}
+        }
+        {last} {20810}
+    }
+    {jordan the newly retrained c.r.a.p. cow} 
+    {
+        {edged} 
+        {
+            {rounds} {29}
+        }
+        {last} {20810}
+    }
+    {juno is perusing some literature} 
+    {
+        {blunt} 
+        {
+            {rounds} {2}
+        }
+        {last} {20813}
+    }
+    {jupiter is pacing the room} 
+    {
+        {blunt} 
+        {
+            {rounds} {1}
+        }
+        {last} {20813}
+    }
+    {justin the rat general} 
+    {
+        {blunt} 
+        {
+            {rounds} {2}
+        }
+        {last} {20813}
+    }
+    {karaket the twisted god-king [antimagic path burning healthy]} 
+    {
+        {last} {20801}
+        {none} 
+        {
+            {leaks} {9}
+            {rounds} {33}
+        }
+    }
+    {kardaak \x7bhellfire\x7d} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {leaks} {1}
+            {rounds} {27}
+        }
+    }
+    {karticos, arch-mage of the pearl trident} 
+    {
+        {blunt} 
+        {
+            {rounds} {1}
+        }
+        {last} {20813}
+    }
+    {kitkat} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {leaks} {3}
+            {rounds} {31}
+        }
+    }
+    {krusty the clown} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {leaks} {1}
+            {rounds} {20}
+        }
+    }
+    {lafxwer, primordial centipede of ash} 
+    {
+        {last} {20801}
+        {none} 
+        {
+            {rounds} {57}
+        }
+    }
+    {large fire elemental} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {rounds} {20}
+        }
+    }
+    {larwon, duergar shop keeper} 
+    {
+        {blunt} 
+        {
+            {rounds} {24}
+        }
         {last} {20809}
     }
-    {zulzor erg of electricity (arcing)} 
+    {leaping rat} 
     {
-        {last} {20809}
+        {last} {20811}
         {none} 
+        {
+            {leaks} {135}
+            {rounds} {360}
+        }
+    }
+    {lelvuly, primordial centipede of ice} 
+    {
+        {last} {20801}
+        {none} 
+        {
+            {rounds} {58}
+        }
+    }
+    {linus the bandit leader} 
+    {
+        {blunt} 
+        {
+            {rounds} {1}
+        }
+        {last} {20813}
+    }
+    {living fungus} 
+    {
+        {blunt} 
+        {
+            {rounds} {122}
+        }
+        {edged} 
+        {
+            {rounds} {11}
+        }
+        {last} {20801}
+        {none} 
+        {
+            {rounds} {2551}
+        }
+    }
+    {lizardman guard} 
+    {
+        {blunt} 
         {
             {rounds} {7}
         }
+        {last} {20812}
+        {none} 
+        {
+            {leaks} {278}
+            {rounds} {1315}
+        }
+    }
+    {lollipop} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {leaks} {2}
+            {rounds} {32}
+        }
+    }
+    {lost soul of the zodiac} 
+    {
+        {blunt} 
+        {
+            {rounds} {120}
+        }
+        {edged} 
+        {
+            {leaks} {1}
+            {rounds} {4787}
+        }
+        {last} {20801}
+        {none} 
+        {
+            {leaks} {6}
+            {rounds} {1070}
+        }
+    }
+    {lt. louise donaldson} 
+    {
+        {blunt} 
+        {
+            {rounds} {1}
+        }
+        {last} {20813}
+    }
+    {lucifer \x7bempowered\x7d \x7bhellfire\x7d} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {leaks} {172}
+            {rounds} {612}
+        }
+    }
+    {lumbering ox} 
+    {
+        {last} {20811}
+        {none} 
+        {
+            {leaks} {83}
+            {rounds} {227}
+        }
+    }
+    {lunchlady doris (large)} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {rounds} {74}
+        }
+    }
+    {lurking boulderfiend} 
+    {
+        {last} {20810}
+        {none} 
+        {
+            {leaks} {2}
+            {rounds} {289}
+        }
+    }
+    {mad security drone} 
+    {
+        {blunt} 
+        {
+            {rounds} {4}
+        }
+        {last} {20813}
+    }
+    {malfunctioning defense drone} 
+    {
+        {blunt} 
+        {
+            {rounds} {2}
+        }
+        {last} {20813}
+    }
+    {mars is playing with his battle gear} 
+    {
+        {blunt} 
+        {
+            {rounds} {2}
+        }
+        {last} {20813}
+    }
+    {marshmallow} 
+    {
+        {edged} 
+        {
+            {leaks} {1}
+            {rounds} {35}
+        }
+        {last} {20810}
+    }
+    {martin brisby} 
+    {
+        {blunt} 
+        {
+            {rounds} {1}
+        }
+        {last} {20813}
+    }
+    {medusa is here, hissing angrily} 
+    {
+        {blunt} 
+        {
+            {rounds} {1}
+        }
+        {last} {20813}
+    }
+    {megatech corporate enforcer elite} 
+    {
+        {blunt} 
+        {
+            {rounds} {33}
+        }
+        {last} {20810}
+    }
+    {menacing mystery meat} 
+    {
+        {last} {20807}
+        {none} 
+        {
+            {rounds} {21}
+        }
+    }
+    {mercury is at his desk, writing a message} 
+    {
+        {blunt} 
+        {
+            {rounds} {2}
+        }
+        {last} {20813}
+    }
+    {metatron, archangel of keter \x7bglowing\x7d} 
+    {
+        {edged} 
+        {
+            {rounds} {27}
+        }
+        {last} {20810}
+    }
+    {midas touches the ground and it turns to gold} 
+    {
+        {blunt} 
+        {
+            {rounds} {1}
+        }
+        {last} {20813}
+    }
+    {mike bolt, keeper of the cup} 
+    {
+        {blunt} 
+        {
+            {rounds} {1}
+        }
+        {last} {20813}
+    }
+    {mike mckelly : ultra technician} 
+    {
+        {blunt} 
+        {
+            {leaks} {1}
+            {rounds} {21}
+        }
+        {last} {20812}
+        {none} 
+        {
+            {leaks} {2}
+            {rounds} {25}
+        }
+    }
+    {mind flayer} 
+    {
+        {blunt} 
+        {
+            {rounds} {38}
+        }
+        {last} {20810}
     }
 }
 
